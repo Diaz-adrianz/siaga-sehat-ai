@@ -1,0 +1,328 @@
+{
+  "f1": {
+    "GEJALA": 0.6881028938906752,
+    "LOKASI": 0.42718446601941745,
+    "PENYAKIT": 0.7019230769230769,
+    "TINDAKAN": 0.5633802816901409,
+    "OBAT": 0.53125
+  },
+  "micro_f1": 0.6479400749063671,
+  "macro_f1": 0.5823681437046622,
+  "ci": {
+    "GEJALA": [
+      0.6392074510720234,
+      0.7368462494819727
+    ],
+    "LOKASI": [
+      0.2883928571428572,
+      0.5494642857142856
+    ],
+    "PENYAKIT": [
+      0.6199999999999999,
+      0.7788461538461539
+    ],
+    "TINDAKAN": [
+      0.43033453887884277,
+      0.6956851119894598
+    ],
+    "OBAT": [
+      0.35131756756756755,
+      0.7000324675324675
+    ]
+  },
+  "ci_micro": [
+    0.606421489336209,
+    0.6891522333637191
+  ],
+  "n_records": 218,
+  "n_wrong": 151,
+  "errors": [
+    {
+      "id": "r1875",
+      "text": "Saya akan menjalani operasi minggu depan dan mulai merasa cemas. Apa saja tips menghadapi kecemasan sebelum operasi agar tetap tenang dan tidak stres berlebihan?",
+      "gold": [
+        "B-TINDAKAN",
+        "B-GEJALA"
+      ],
+      "pred": [
+        "B-TINDAKAN",
+        "B-GEJALA"
+      ]
+    },
+    {
+      "id": "r0377",
+      "text": "Dok, saya mengalami bengkak di sendi lutut karena jatuh. Saya sering kompres dingin, tapi khawatir kalau kelamaan bisa bahaya. Sebenarnya, berapa menit durasi aman untuk kompres dingin pada sendi beng",
+      "gold": [
+        "B-GEJALA",
+        "B-TINDAKAN",
+        "I-TINDAKAN"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "B-LOKASI",
+        "I-LOKASI",
+        "B-TINDAKAN",
+        "I-TINDAKAN"
+      ]
+    },
+    {
+      "id": "r0653",
+      "text": "Dok, saya mau tanya soal gigi bungsu saya yang tumbuh miring ke arah pipi. Usia saya 25 tahun dan sudah beberapa minggu ini sering terasa nyeri, kadang sampai sakit kepala juga. Apakah kondisi ini har",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-TINDAKAN"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "B-LOKASI",
+        "B-TINDAKAN"
+      ]
+    },
+    {
+      "id": "r0746",
+      "text": "Dok, saya berusia 28 tahun dan ingin memperbaiki warna serta bentuk gigi depan yang agak renggang. Apakah veneer gigi bisa jadi solusi yang aman dan tahan lama untuk memperbaiki tampilan gigi?",
+      "gold": [
+        "B-GEJALA",
+        "B-TINDAKAN",
+        "I-TINDAKAN"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "B-OBAT"
+      ]
+    },
+    {
+      "id": "r0832",
+      "text": "Alo dok, saya pengguna KB suntik 1 bulan sudah 4 kali, tapi haid saya tiba-tiba hilang selama 2 bulan terakhir. Apakah ini wajar terjadi pada pemakai KB suntik dan apakah perlu dilakukan pemeriksaan l",
+      "gold": [
+        "B-TINDAKAN",
+        "I-TINDAKAN",
+        "B-GEJALA",
+        "I-GEJALA"
+      ],
+      "pred": [
+        "B-TINDAKAN",
+        "I-TINDAKAN"
+      ]
+    },
+    {
+      "id": "r0970",
+      "text": "Dok, saya obesitas dan belakangan ini sering merasa lemas, mudah mengantuk, dan luka di kulit saya jadi lama sembuhnya. Apakah kondisi seperti ini bisa jadi tanda awal diabetes? Bagaimana cara membeda",
+      "gold": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA"
+      ],
+      "pred": [
+        "B-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA"
+      ]
+    },
+    {
+      "id": "r1426",
+      "text": "Siang dok, ayah saya usia 55 tahun sudah lama mendengkur keras saat tidur, dan kadang terbangun tiba-tiba dengan napas tersengal. Apakah kebiasaan mendengkur ini bisa berkembang jadi sleep apnea? Apa ",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r0572",
+      "text": "Halo, mau konsultasi ya, Dok. Saya wanita usia 29 tahun, beberapa hari setelah berhubungan intim, keputihan saya jadi berbau bawang yang cukup menyengat, padahal sebelumnya tidak pernah seperti ini. T",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r1252",
+      "text": "Hai dok, anak saya usia 3 tahun sering batuk pilek, tapi kali ini napasnya terdengar serak dan berat, beda dari biasanya. Bagaimana perbedaan croup dan batuk pilek biasa pada balita? Apa yang harus sa",
+      "gold": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "I-GEJALA"
+      ]
+    },
+    {
+      "id": "r1336",
+      "text": "Dok, saya punya anak umur 5 tahun. Kulitnya sering merah-merah dan timbul ruam setelah main di luar rumah. Kadang disertai bintik-bintik kecil yang bikin dia rewel karena gatal. Apakah ini alergi atau",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-LOKASI",
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r0543",
+      "text": "Siang dok, saya sudah beberapa kali mengalami wasir yang keluar saat BAB, kadang bisa masuk sendiri, kadang harus didorong dengan tangan. Apakah ini termasuk wasir luar atau dalam, dan kapan kondisi i",
+      "gold": [
+        "B-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r0309",
+      "text": "Dok, saya sering merasa perut bawah sakit sebelah kanan setiap masa ovulasi, biasanya berlangsung 1-2 hari. Tapi bulan ini lebih sakit dari biasanya. Apakah nyeri ovulasi yang lebih parah dari biasany",
+      "gold": [
+        "B-GEJALA",
+        "B-PENYAKIT"
+      ],
+      "pred": [
+        "B-LOKASI",
+        "I-LOKASI",
+        "B-GEJALA",
+        "B-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r0320",
+      "text": "Dok, saya sering merasa mual, perut melilit, dan kadang disertai demam ringan setelah makan di luar. Apakah ini bisa jadi tanda infeksi saluran cerna? Bagaimana cara membedakan infeksi saluran cerna d",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "B-LOKASI",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r1035",
+      "text": "Dok, saya perempuan usia 32 tahun, mau tanya soal gejala dermatitis perioral. Sudah beberapa minggu ini di sekitar mulut saya muncul ruam kemerahan, kadang terasa gatal dan perih, kadang juga keluar b",
+      "gold": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA"
+      ],
+      "pred": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA"
+      ]
+    },
+    {
+      "id": "r1568",
+      "text": "Dok, saya sering bingung membedakan ketombe kering dan ketombe berminyak. Apa sih perbedaan gejalanya, dan bagaimana cara mengatasinya supaya tidak makin parah?",
+      "gold": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA"
+      ],
+      "pred": [
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r1096",
+      "text": "Pagi dokter, saya perempuan usia 40 tahun, tiba-tiba suara jadi serak sejak beberapa hari lalu. Tidak ada riwayat GERD, alergi, atau penyakit tiroid. Saya juga tidak mengalami batuk atau demam. Apakah",
+      "gold": [
+        "B-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "I-GEJALA"
+      ]
+    },
+    {
+      "id": "r1979",
+      "text": "Dok, saya perempuan usia 38 tahun baru melahirkan dua bulan lalu. Sejak melahirkan, saya sering tidak bisa menahan pipis terutama saat mengangkat barang berat. Apakah ini normal dan bagaimana cara men",
+      "gold": [
+        "B-PENYAKIT",
+        "I-PENYAKIT",
+        "B-GEJALA",
+        "I-GEJALA"
+      ],
+      "pred": [
+        "B-PENYAKIT",
+        "B-GEJALA"
+      ]
+    },
+    {
+      "id": "r1828",
+      "text": "Gusi saya sering bengkak dan berdarah saat menyikat gigi. Saya sudah rajin sikat gigi, tapi radang gusinya sering kambuh. Apa saja cara mencegah radang gusi agar tidak kambuh lagi? Adakah perawatan kh",
+      "gold": [
+        "B-GEJALA",
+        "B-PENYAKIT"
+      ],
+      "pred": [
+        "B-LOKASI",
+        "B-GEJALA"
+      ]
+    },
+    {
+      "id": "r1362",
+      "text": "Halo dok, saya mau tanya. Beberapa minggu terakhir, saya sering mengalami muntah asam di pagi hari, rasanya asam dan perut terasa tidak nyaman. Saya memang punya masalah lambung sebelumnya. Apa penyeb",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-LOKASI",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    },
+    {
+      "id": "r0458",
+      "text": "Selamat pagi, Dokter, saya mau tanya soal anak yang terlambat bicara. Anak saya perempuan umur 3 tahun masih belum bisa berbicara jelas, kebanyakan hanya mengucapkan kata-kata tunggal dan sering menun",
+      "gold": [
+        "B-GEJALA",
+        "I-GEJALA",
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ],
+      "pred": [
+        "B-PENYAKIT",
+        "I-PENYAKIT"
+      ]
+    }
+  ]
+}

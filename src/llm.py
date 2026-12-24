@@ -53,6 +53,8 @@ class CachedLLM:
         if key in self._cache:
             return self._cache[key]
         response = self.client.complete(prompt, model=model, max_tokens=max_tokens)
+        if not response.strip():
+            return response
         self._cache[key] = response
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
         with self.cache_path.open("a", encoding="utf-8") as f:
@@ -67,7 +69,8 @@ class OpenAICompatClient:
     """Stdlib-only client for an OpenAI-compatible /chat/completions endpoint."""
 
     def __init__(self, base_url: str | None = None, api_key: str | None = None, timeout: int = 90):
-        self.base_url = (base_url or os.environ["LLM_BASE_URL"]).rstrip("/")
+        base = (base_url or os.environ["LLM_BASE_URL"]).rstrip("/")
+        self.endpoint = base if base.endswith("/chat/completions") else base + "/chat/completions"
         self.api_key = api_key or os.environ["LLM_API_KEY"]
         self.timeout = timeout
 
@@ -77,18 +80,23 @@ class OpenAICompatClient:
             "messages": [{"role": "user", "content": prompt}],
             "max_tokens": max_tokens,
             "temperature": 0,
+            "reasoning": {"enabled": False},
         }
         req = urllib.request.Request(
-            f"{self.base_url}/chat/completions",
+            self.endpoint,
             data=json.dumps(payload).encode(),
             headers={
                 "Content-Type": "application/json",
+                "Accept": "application/json",
+                "User-Agent": "triage-agent/0.1",
                 "Authorization": f"Bearer {self.api_key}",
+                "x-opencode-session": os.environ.get("LLM_SESSION_ID")
+                or os.environ.get("OPENCODE_SESSION_ID", "triage-agent"),
             },
         )
         with urllib.request.urlopen(req, timeout=self.timeout) as resp:
             data = json.loads(resp.read())
-        return data["choices"][0]["message"]["content"]
+        return data["choices"][0]["message"].get("content") or ""
 
 
 def cheap_model() -> str:

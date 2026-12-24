@@ -36,7 +36,7 @@ def label_prompt(record) -> str:
 
 def label_record(record, llm, model: str) -> dict:
     try:
-        resp = llm.complete(label_prompt(record), model=model, max_tokens=120)
+        resp = llm.complete(label_prompt(record), model=model, max_tokens=800)
     except Exception:
         return {"id": record.id, "kelas": None, "alasan": "error"}
     return {"id": record.id, **_parse_triage(resp)}

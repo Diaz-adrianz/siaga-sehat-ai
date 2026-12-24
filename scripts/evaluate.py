@@ -139,6 +139,8 @@ def run_answer() -> None:
 
     answered = [r for r in rows if not r["ditolak"]]
     grounded_vals = [r["grounded"] for r in answered if r["grounded"] is not None]
+    test_rows = [r for r in rows if r["kind"] == "test"]
+    test_grounded = [r["grounded"] for r in test_rows if r["grounded"] is not None]
     precs = [r["citation_precision"] for r in rows if r["citation_precision"] is not None]
     emergency_rows = [r for r in rows if r["kind"] == "darurat"]
     ood_rows = [r for r in rows if r["kind"] == "luar_domain"]
@@ -147,6 +149,8 @@ def run_answer() -> None:
         "n_answered": len(answered),
         "grounded_rate": (sum(1 for g in grounded_vals if g) / len(grounded_vals)) if grounded_vals else None,
         "n_judged": len(grounded_vals),
+        "grounded_rate_test": (sum(1 for g in test_grounded if g) / len(test_grounded)) if test_grounded else None,
+        "n_test_judged": len(test_grounded),
         "citation_precision_mean": (sum(precs) / len(precs)) if precs else None,
         "citation_precision_n": len(precs),
         "emergency_handled_rate": sum(1 for r in emergency_rows if r["triage"] == "Darurat") / len(emergency_rows),

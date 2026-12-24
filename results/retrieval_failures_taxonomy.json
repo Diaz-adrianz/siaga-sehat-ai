@@ -1,0 +1,21 @@
+{
+  "source": "results/retrieval_eval.json",
+  "n_failures": 15,
+  "taxonomy": {
+    "topik_khusus": {
+      "count": 10,
+      "ids": ["r0832", "r1311", "r1549", "r0116", "r1631", "r1836", "r1611", "r2156", "r0179", "r1704"],
+      "description": "topik klinis atau populasi khusus (KB suntik, IMS, mata merah, ASI pascalahir/kehamilan, sendi rahang, infeksi gigi, program hamil, bius ILA, panu saat hamil)"
+    },
+    "kombinasi_gejala": {
+      "count": 4,
+      "ids": ["r0602", "r1632", "r1852", "r0038"],
+      "description": "keluhan atau pertanyaan dengan kombinasi gejala/pemicu (sendawa setelah makan, kembung-mual-diare, nyeri perut atas setelah makanan berlemak, asam urat dan makanan)"
+    },
+    "gaya_hidup_umum": {
+      "count": 1,
+      "ids": ["r1244"],
+      "description": "pertanyaan gaya hidup sehat yang umum dan tidak spesifik"
+    }
+  }
+}

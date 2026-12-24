@@ -1,0 +1,56 @@
+{
+  "n": 71,
+  "kappa": 0.9018659295093295,
+  "macro_f1": 0.9138257575757577,
+  "accuracy": 0.9436619718309859,
+  "recall": {
+    "Mandiri": 1.0,
+    "Perlu dokter": 0.9393939393939394,
+    "Darurat": 0.7142857142857143
+  },
+  "confusion": {
+    "Mandiri": {
+      "Mandiri": 31,
+      "Perlu dokter": 0,
+      "Darurat": 0
+    },
+    "Perlu dokter": {
+      "Mandiri": 2,
+      "Perlu dokter": 31,
+      "Darurat": 0
+    },
+    "Darurat": {
+      "Mandiri": 0,
+      "Perlu dokter": 2,
+      "Darurat": 5
+    }
+  },
+  "undertriage": [
+    "r0798",
+    "r0451",
+    "r0716",
+    "r2048"
+  ],
+  "undertriage_detail": [
+    {
+      "id": "r0798",
+      "kelas_manusia": "Perlu dokter",
+      "kelas_lemah": "Mandiri"
+    },
+    {
+      "id": "r0451",
+      "kelas_manusia": "Perlu dokter",
+      "kelas_lemah": "Mandiri"
+    },
+    {
+      "id": "r0716",
+      "kelas_manusia": "Darurat",
+      "kelas_lemah": "Perlu dokter"
+    },
+    {
+      "id": "r2048",
+      "kelas_manusia": "Darurat",
+      "kelas_lemah": "Perlu dokter"
+    }
+  ]
+}

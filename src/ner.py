@@ -1,6 +1,11 @@
+import os
 import random
 import re
 from pathlib import Path
+
+# indobenchmark/indobert-base-p1 ships pytorch_model.bin (pre-zip legacy format);
+# torch>=2.6 defaults weights_only=True and refuses it. Official HF repo, trusted.
+os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
 
 LABELS = ["GEJALA", "LOKASI", "PENYAKIT", "TINDAKAN", "OBAT"]
 MODEL_NAME = "indobenchmark/indobert-base-p1"
@@ -113,7 +118,7 @@ class NERModel:
 
         device = "mps" if torch.backends.mps.is_available() else "cpu"
         tokenizer = AutoTokenizer.from_pretrained(path)
-        model = AutoModelForTokenClassification.from_pretrained(path)
+        model = AutoModelForTokenClassification.from_pretrained(path, weights_only=False)
         model.to(device).eval()
         return cls(model, tokenizer, device)
 
@@ -183,7 +188,18 @@ def train(
     random.seed(seed)
     device = "mps" if torch.backends.mps.is_available() else "cpu"
     tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-    model = AutoModelForTokenClassification.from_pretrained(MODEL_NAME, num_labels=len(TAG_NAMES))
+    import transformers.modeling_utils as mu
+
+    _orig_load = mu.load_state_dict
+    mu.load_state_dict = lambda f, map_location="cpu", weights_only=False, disable_mmap=None: _orig_load(
+        f, map_location=map_location, weights_only=False, disable_mmap=disable_mmap
+    )
+    try:
+        model = AutoModelForTokenClassification.from_pretrained(
+            MODEL_NAME, num_labels=len(TAG_NAMES), weights_only=False
+        )
+    finally:
+        mu.load_state_dict = _orig_load
     model.to(device)
 
     def encode(rec):

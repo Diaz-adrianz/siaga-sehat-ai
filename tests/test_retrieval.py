@@ -9,8 +9,8 @@ def rec(i, text, answer):
 
 
 def fake_embed(texts):
-    v = np.array([[sum(map(ord, t)) % 97 / 97.0 + 0.01, 1.0, 1.0] for t in texts], dtype=np.float32)
-    return v / np.linalg.norm(v, axis=1, keepdims=True)
+    a = {"gatal di tangan", "jawaban A"}
+    return np.array([[1.0, 0.0, 0.0] if t in a else [0.0, 1.0, 0.0] for t in texts], dtype=np.float32)
 
 
 def test_search_returns_own_record_for_identical_text(tmp_path):

@@ -78,11 +78,13 @@ def build_cases() -> list[dict]:
 
 
 def judge_grounded(llm, model: str, complaint: str, hits_text: list[str], answer: str) -> dict:
-    sources = "\n\n".join(f"[{i + 1}] {t[:900]}" for i, t in enumerate(hits_text))
+    sources = "\n\n".join(f"[{i + 1}] {t}" for i, t in enumerate(hits_text))
     prompt = (
         "Kamu penilai faithfulness jawaban kesehatan.\n"
         "Diberikan keluhan, sumber bernomor, dan jawaban asisten.\n"
-        "Nilai apakah SETIAP klaim kesehatan dalam jawaban didukung sumber bernomor.\n"
+        "Nilai apakah SETIAP klaim kesehatan faktual dalam jawaban didukung sumber bernomor.\n"
+        "Klaim didukung bila tercantum atau tersirat langsung dari sumber. "
+        "Saran umum untuk berkonsultasi ke dokter tidak dihitung sebagai klaim.\n"
         f"Keluhan: {complaint}\n\nSumber:\n{sources}\n\nJawaban:\n{answer}\n\n"
         'Balas HANYA JSON: {"grounded": true, "tidak_didukung": ["klaim singkat"]}'
     )

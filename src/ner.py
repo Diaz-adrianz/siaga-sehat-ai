@@ -64,15 +64,40 @@ def _predict_bio(text: str, model) -> list[str]:
     return _bio_from_spans(tokens, [(p["start"], p["end"], p["label"]) for p in preds])
 
 
+def _decode_spans(tags: list[str]) -> list[tuple[str, int, int]]:
+    spans = []
+    start = end = None
+    label = None
+    for i, tag in enumerate(tags + ["O"]):
+        if tag.startswith("B-") or (tag.startswith("I-") and (label is None or tag[2:] != label)):
+            if label is not None:
+                spans.append((label, start, end))
+            label = tag[2:]
+            start = end = i
+        elif tag.startswith("I-") and label is not None and tag[2:] == label:
+            end = i
+        else:
+            if label is not None:
+                spans.append((label, start, end))
+            label = start = end = None
+    return spans
+
+
 def evaluate(records, model, n_boot: int = 1000, seed: int = 42) -> dict:
     y_true, y_pred = [], []
     errors = []
+    error_ids = []
+    outcomes = {l: {"gold_exact": 0, "gold_boundary": 0, "gold_wrong_type": 0, "gold_missed": 0,
+                    "pred_exact": 0, "pred_boundary": 0, "pred_wrong_type": 0, "pred_spurious": 0}
+                for l in LABELS}
+    missed_tokens: dict[str, dict[str, int]] = {l: {} for l in LABELS}
     for rec in records:
-        _, gold = to_bio(rec)
+        tokens, gold = to_bio(rec)
         pred = _predict_bio(rec.text, model)
         y_true.append(gold)
         y_pred.append(pred)
         if gold != pred:
+            error_ids.append(rec.id)
             errors.append(
                 {
                     "id": rec.id,
@@ -81,6 +106,32 @@ def evaluate(records, model, n_boot: int = 1000, seed: int = 42) -> dict:
                     "pred": [x for x in dict.fromkeys(pred) if x != "O"],
                 }
             )
+        gs = _decode_spans(gold)
+        ps = _decode_spans(pred)
+        for glabel, ga, gb in gs:
+            exact = any(pl == glabel and pa == ga and pb == gb for pl, pa, pb in ps)
+            if exact:
+                outcomes[glabel]["gold_exact"] += 1
+                continue
+            same_overlap = any(pl == glabel and max(pa, ga) < min(pb + 1, gb + 1) for pl, pa, pb in ps)
+            type_overlap = any(pl != glabel and max(pa, ga) < min(pb + 1, gb + 1) for pl, pa, pb in ps)
+            if same_overlap:
+                outcomes[glabel]["gold_boundary"] += 1
+            elif type_overlap:
+                outcomes[glabel]["gold_wrong_type"] += 1
+            else:
+                outcomes[glabel]["gold_missed"] += 1
+                for tok in tokens[ga : gb + 1]:
+                    missed_tokens[glabel][tok] = missed_tokens[glabel].get(tok, 0) + 1
+        for plabel, pa, pb in ps:
+            if any(gl == plabel and ga == pa and gb == pb for gl, ga, gb in gs):
+                outcomes[plabel]["pred_exact"] += 1
+            elif any(gl == plabel and max(ga, pa) < min(gb + 1, pb + 1) for gl, ga, gb in gs):
+                outcomes[plabel]["pred_boundary"] += 1
+            elif any(gl != plabel and max(ga, pa) < min(gb + 1, pb + 1) for gl, ga, gb in gs):
+                outcomes[plabel]["pred_wrong_type"] += 1
+            else:
+                outcomes[plabel]["pred_spurious"] += 1
     f1, micro, macro = _scores(y_true, y_pred)
     rng = random.Random(seed)
     n = len(records)
@@ -100,7 +151,13 @@ def evaluate(records, model, n_boot: int = 1000, seed: int = 42) -> dict:
         "ci": ci,
         "ci_micro": [_pct(boots_micro, 0.025), _pct(boots_micro, 0.975)],
         "n_records": n,
-        "n_wrong": len(errors),
+        "n_wrong": len(error_ids),
+        "error_ids": error_ids,
+        "error_summary": outcomes,
+        "worst_missed_tokens": {
+            l: sorted(d.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+            for l, d in missed_tokens.items()
+        },
         "errors": errors[:20],
     }
 

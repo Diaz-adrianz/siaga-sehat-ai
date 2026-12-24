@@ -36,6 +36,415 @@
   ],
   "n_records": 218,
   "n_wrong": 151,
+  "error_ids": [
+    "r1875",
+    "r0377",
+    "r0653",
+    "r0746",
+    "r0832",
+    "r0970",
+    "r1426",
+    "r0572",
+    "r1252",
+    "r1336",
+    "r0543",
+    "r0309",
+    "r0320",
+    "r1035",
+    "r1568",
+    "r1096",
+    "r1979",
+    "r1828",
+    "r1362",
+    "r0458",
+    "r0118",
+    "r0597",
+    "r0909",
+    "r0497",
+    "r0715",
+    "r1697",
+    "r0478",
+    "r1318",
+    "r1721",
+    "r0852",
+    "r1038",
+    "r0361",
+    "r0541",
+    "r1870",
+    "r1241",
+    "r1437",
+    "r0662",
+    "r0081",
+    "r0022",
+    "r0658",
+    "r0986",
+    "r1325",
+    "r1433",
+    "r1311",
+    "r1785",
+    "r1810",
+    "r0718",
+    "r1672",
+    "r2051",
+    "r1351",
+    "r1406",
+    "r1503",
+    "r0475",
+    "r1876",
+    "r0734",
+    "r1742",
+    "r0602",
+    "r1391",
+    "r0363",
+    "r0679",
+    "r0432",
+    "r1549",
+    "r0577",
+    "r0687",
+    "r1858",
+    "r0136",
+    "r1607",
+    "r1893",
+    "r0237",
+    "r1606",
+    "r0610",
+    "r0896",
+    "r0159",
+    "r1324",
+    "r1164",
+    "r1976",
+    "r0728",
+    "r1104",
+    "r1974",
+    "r1857",
+    "r0976",
+    "r0440",
+    "r0690",
+    "r0206",
+    "r0667",
+    "r0643",
+    "r1774",
+    "r2032",
+    "r1243",
+    "r1648",
+    "r0100",
+    "r2013",
+    "r2110",
+    "r1631",
+    "r1960",
+    "r0956",
+    "r1801",
+    "r1688",
+    "r0979",
+    "r2033",
+    "r1852",
+    "r1416",
+    "r1836",
+    "r0143",
+    "r1009",
+    "r1083",
+    "r0064",
+    "r0482",
+    "r0790",
+    "r0522",
+    "r1365",
+    "r0193",
+    "r1090",
+    "r1063",
+    "r0542",
+    "r1522",
+    "r2063",
+    "r0826",
+    "r1572",
+    "r0287",
+    "r1459",
+    "r1601",
+    "r1072",
+    "r0785",
+    "r0301",
+    "r2156",
+    "r0319",
+    "r0604",
+    "r1582",
+    "r1820",
+    "r0816",
+    "r1877",
+    "r1733",
+    "r1759",
+    "r1294",
+    "r1720",
+    "r1739",
+    "r1882",
+    "r0179",
+    "r1182",
+    "r1092",
+    "r0856",
+    "r0249",
+    "r0978",
+    "r1726",
+    "r2138",
+    "r0932",
+    "r1209",
+    "r1907",
+    "r1712",
+    "r1704"
+  ],
+  "error_summary": {
+    "GEJALA": {
+      "gold_exact": 214,
+      "gold_boundary": 40,
+      "gold_wrong_type": 3,
+      "gold_missed": 32,
+      "pred_exact": 214,
+      "pred_boundary": 42,
+      "pred_wrong_type": 15,
+      "pred_spurious": 62
+    },
+    "LOKASI": {
+      "gold_exact": 22,
+      "gold_boundary": 5,
+      "gold_wrong_type": 9,
+      "gold_missed": 13,
+      "pred_exact": 22,
+      "pred_boundary": 5,
+      "pred_wrong_type": 2,
+      "pred_spurious": 25
+    },
+    "PENYAKIT": {
+      "gold_exact": 73,
+      "gold_boundary": 9,
+      "gold_wrong_type": 11,
+      "gold_missed": 21,
+      "pred_exact": 73,
+      "pred_boundary": 10,
+      "pred_wrong_type": 2,
+      "pred_spurious": 9
+    },
+    "TINDAKAN": {
+      "gold_exact": 20,
+      "gold_boundary": 4,
+      "gold_wrong_type": 4,
+      "gold_missed": 15,
+      "pred_exact": 20,
+      "pred_boundary": 4,
+      "pred_wrong_type": 0,
+      "pred_spurious": 4
+    },
+    "OBAT": {
+      "gold_exact": 17,
+      "gold_boundary": 7,
+      "gold_wrong_type": 0,
+      "gold_missed": 4,
+      "pred_exact": 17,
+      "pred_boundary": 7,
+      "pred_wrong_type": 4,
+      "pred_spurious": 8
+    }
+  },
+  "worst_missed_tokens": {
+    "GEJALA": [
+      [
+        "sulit",
+        3
+      ],
+      [
+        "-",
+        2
+      ],
+      [
+        "badan",
+        2
+      ],
+      [
+        "berat",
+        2
+      ],
+      [
+        "haid",
+        2
+      ],
+      [
+        "naik",
+        2
+      ],
+      [
+        "penuh",
+        2
+      ],
+      [
+        "susah",
+        2
+      ],
+      [
+        "tiba",
+        2
+      ],
+      [
+        "tidak",
+        2
+      ]
+    ],
+    "LOKASI": [
+      [
+        "mata",
+        3
+      ],
+      [
+        "perut",
+        2
+      ],
+      [
+        "wajah",
+        2
+      ],
+      [
+        "Telapak",
+        1
+      ],
+      [
+        "kepala",
+        1
+      ],
+      [
+        "kulit",
+        1
+      ],
+      [
+        "leher",
+        1
+      ],
+      [
+        "lengan",
+        1
+      ],
+      [
+        "penis",
+        1
+      ],
+      [
+        "punggung",
+        1
+      ]
+    ],
+    "PENYAKIT": [
+      [
+        "alergi",
+        3
+      ],
+      [
+        "gigi",
+        2
+      ],
+      [
+        "infeksi",
+        2
+      ],
+      [
+        "jantung",
+        2
+      ],
+      [
+        "penyakit",
+        2
+      ],
+      [
+        "GERD",
+        1
+      ],
+      [
+        "abses",
+        1
+      ],
+      [
+        "angin",
+        1
+      ],
+      [
+        "badan",
+        1
+      ],
+      [
+        "belakangan",
+        1
+      ]
+    ],
+    "TINDAKAN": [
+      [
+        "operasi",
+        3
+      ],
+      [
+        "persalinan",
+        3
+      ],
+      [
+        "pemeriksaan",
+        2
+      ],
+      [
+        "Terapi",
+        1
+      ],
+      [
+        "dipijat",
+        1
+      ],
+      [
+        "hangat",
+        1
+      ],
+      [
+        "keratosis",
+        1
+      ],
+      [
+        "kompres",
+        1
+      ],
+      [
+        "melahirkan",
+        1
+      ],
+      [
+        "pengobatan",
+        1
+      ]
+    ],
+    "OBAT": [
+      [
+        "ILA",
+        1
+      ],
+      [
+        "beras",
+        1
+      ],
+      [
+        "body",
+        1
+      ],
+      [
+        "dekongestan",
+        1
+      ],
+      [
+        "hidung",
+        1
+      ],
+      [
+        "lotion",
+        1
+      ],
+      [
+        "merah",
+        1
+      ],
+      [
+        "semprotan",
+        1
+      ]
+    ]
+  },
   "errors": [
     {
       "id": "r1875",

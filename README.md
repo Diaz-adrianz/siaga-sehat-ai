@@ -1,3 +1,5 @@
+<p align="left"><img src="assets/logo.png" alt="Logo Siaga Sehat" width="120"></p>
+
 # Siaga Sehat — Agen Triage Keluhan Kesehatan
 
 **UAS Pemrosesan Bahasa Alami 2026/2027 · Tema: Pengabdian Masyarakat**
@@ -173,7 +175,7 @@ EOF
 .venv/bin/python scripts/evaluate.py answer      # results/answer_eval.json + answer_cases.md
 .venv/bin/python scripts/evaluate.py latency     # results/latency.json
 
-# 6. Jalankan UI
+# 6. Jalankan UI (browser tidak terbuka otomatis; buka http://localhost:8501 manual)
 .venv/bin/streamlit run app.py
 
 # 7. Tes

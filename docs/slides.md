@@ -76,7 +76,7 @@ Warna selalu disertai label teks/ikon; jangan mengandalkan warna saja. Kontras m
   - `Cek urgensi, ambil langkah aman.`
   - `UAS Pemrosesan Bahasa Alami 2026/2027 · Tema: Pengabdian Masyarakat`
   - `[Nama] · [NIM]`
-- **Catatan visual:** tidak ada chart. Logo/ikon percakapan dengan garis denyut; jangan tampilkan screenshot UI di cover.
+- **Catatan visual:** tidak ada chart. Pakai logo `assets/logo.png` di cover; jangan tampilkan screenshot UI.
 
 ### Slide 1 — Masalah & Tema Pengabdian Masyarakat
 

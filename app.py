@@ -45,6 +45,7 @@ def load_agent() -> Agent:
 
 
 st.set_page_config(page_title="Siaga Sehat — Agen Triage Keluhan Kesehatan")
+st.logo("assets/logo.png", size="large")
 st.title("Siaga Sehat")
 st.caption("Agen Triage Keluhan Kesehatan · Cek urgensi, ambil langkah aman.")
 

@@ -9,7 +9,7 @@ def rec(i, text, answer):
 
 
 def fake_embed(texts):
-    v = np.array([[hash(t) % 97 / 97.0, 1.0, 1.0] for t in texts], dtype=np.float32)
+    v = np.array([[sum(map(ord, t)) % 97 / 97.0 + 0.01, 1.0, 1.0] for t in texts], dtype=np.float32)
     return v / np.linalg.norm(v, axis=1, keepdims=True)
 
 

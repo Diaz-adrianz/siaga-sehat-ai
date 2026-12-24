@@ -39,8 +39,10 @@ def draft_answer(complaint: str, intake: dict, triage: dict, hits, llm, model: s
         "Jawaban:"
     )
     try:
-        draft = llm.complete(prompt, model=model, max_tokens=400)
+        draft = llm.complete(prompt, model=model, max_tokens=1500)
     except Exception:
+        return _refuse("gagal menyusun jawaban")
+    if not draft.strip():
         return _refuse("gagal menyusun jawaban")
     if has_dosage(draft):
         return _refuse("jawaban memuat dosis")

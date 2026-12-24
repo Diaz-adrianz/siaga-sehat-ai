@@ -21,7 +21,11 @@ def _parse_triage(resp: str) -> dict:
         return dict(FALLBACK)
     if obj.get("kelas") not in CLASSES:
         return dict(FALLBACK)
-    return {"kelas": obj["kelas"], "alasan": str(obj.get("alasan", ""))[:200]}
+    return {
+        "kelas": obj["kelas"],
+        "alasan": str(obj.get("alasan", ""))[:200],
+        "kesehatan": obj.get("kesehatan") is not False,
+    }
 
 
 def label_prompt(record) -> str:
@@ -58,11 +62,12 @@ def triage(complaint: str, llm, model: str, examples: list[dict]) -> dict:
         "Kamu asisten triase kesehatan untuk masyarakat Indonesia.\n"
         + _DEFS
         + ('Contoh:\n' + fewshot + "\n\n" if fewshot else "")
+        + "Isi \"kesehatan\": false HANYA jika keluhan jelas bukan tentang kesehatan fisik atau mental.\n\n"
         + f"Keluhan: {complaint}\n\n"
-        + 'Balas HANYA JSON: {"kelas": "...", "alasan": "..."} dengan alasan maksimal 20 kata.'
+        + 'Balas HANYA JSON: {"kelas": "...", "alasan": "...", "kesehatan": true} dengan alasan maksimal 20 kata.'
     )
     try:
-        resp = llm.complete(prompt, model=model, max_tokens=120)
+        resp = llm.complete(prompt, model=model, max_tokens=800)
     except Exception:
         return dict(FALLBACK)
     return _parse_triage(resp)

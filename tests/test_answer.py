@@ -53,3 +53,8 @@ def test_llm_error_returns_referral():
 
 def test_has_dosage():
     assert has_dosage("2 tablet") and has_dosage("10 ml") and not has_dosage("kompres hangat")
+
+
+def test_empty_draft_returns_referral():
+    out = draft_answer("pusing", {}, {"kelas": "Mandiri"}, HITS, FakeLLM("   "), "m")
+    assert out["ditolak"] is True and out["teks"] == REFERRAL

@@ -61,6 +61,13 @@ class Agent:
         try:
             intake = build_intake(full, self.ner_model)
             tr = triage(full, self.llm, self.strong_model, self.fewshot)
+            if tr.get("kesehatan") is False:
+                return {
+                    "triage": tr,
+                    "intake": intake,
+                    "jawaban": _jawaban(REFERRAL, True, "di luar domain kesehatan"),
+                    "tindak_lanjut": None,
+                }
             if tr["kelas"] == "Darurat":
                 return {
                     "triage": tr,

@@ -74,3 +74,10 @@ def test_llm_error_never_escapes():
 
     out = make_agent(Boom()).reply("gatal di tangan", [])
     assert out["triage"]["kelas"] == "Perlu dokter" and out["jawaban"]["ditolak"] is True
+
+
+def test_out_of_domain_refusal_without_search():
+    llm = CountingLLM('{"kelas": "Mandiri", "alasan": "bukan kesehatan", "kesehatan": false}')
+    agent = make_agent(llm)
+    out = agent.reply("cara membuat nasi goreng", [])
+    assert out["jawaban"]["ditolak"] is True and agent.index.searches == 0

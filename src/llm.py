@@ -68,11 +68,18 @@ class CachedLLM:
 class OpenAICompatClient:
     """Stdlib-only client for an OpenAI-compatible /chat/completions endpoint."""
 
-    def __init__(self, base_url: str | None = None, api_key: str | None = None, timeout: int = 90):
+    def __init__(
+        self,
+        base_url: str | None = None,
+        api_key: str | None = None,
+        timeout: int = 90,
+        reasoning: dict | None = None,
+    ):
         base = (base_url or os.environ["LLM_BASE_URL"]).rstrip("/")
         self.endpoint = base if base.endswith("/chat/completions") else base + "/chat/completions"
         self.api_key = api_key or os.environ["LLM_API_KEY"]
         self.timeout = timeout
+        self.reasoning = reasoning
 
     def complete(self, prompt: str, *, model: str, max_tokens: int = 512) -> str:
         payload = {
@@ -80,8 +87,9 @@ class OpenAICompatClient:
             "messages": [{"role": "user", "content": prompt}],
             "max_tokens": max_tokens,
             "temperature": 0,
-            "reasoning": {"enabled": False},
         }
+        if self.reasoning is not None:
+            payload["reasoning"] = self.reasoning
         req = urllib.request.Request(
             self.endpoint,
             data=json.dumps(payload).encode(),

@@ -33,7 +33,7 @@ def label(n: int) -> None:
     print(f"sample={len(sample)} done={len(done)} todo={len(todo)}")
     if not todo:
         return
-    llm = CachedLLM(OpenAICompatClient())
+    llm = CachedLLM(OpenAICompatClient(reasoning={"enabled": False}))
     model = cheap_model()
     RESULTS.mkdir(parents=True, exist_ok=True)
     failed = 0

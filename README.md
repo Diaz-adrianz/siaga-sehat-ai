@@ -22,7 +22,7 @@ memberi diagnosis, resep, atau dosis.
 | Keterbatasan | Bagian [Keterbatasan](#keterbatasan) dan `docs/evaluation.md` §3 |
 | Etika dan keamanan | Disclaimer, penolakan luar domain, larangan dosis, atribusi sumber, API key di `.env`, tanpa penyimpanan keluhan |
 | Pengembangan lanjutan | Bagian [Pengembangan lanjutan](#pengembangan-lanjutan), diturunkan dari kegagalan evaluasi |
-| Presentasi maksimal 10 menit (PL01, PL03) | Alur presentasi dan tiga kasus demo di `docs/demo-guide.md` |
+| Presentasi maksimal 10 menit (PL01, PL03) | Struktur slide + style guide di `docs/slides.md`; naskah dan aksi per slide di `docs/demo-script.md` |
 
 ## Arsitektur singkat
 
@@ -187,8 +187,8 @@ menangani pelabelan lemah LLM, lembar verifikasi manusia, dan metrik triase.
 | Perlu dokter | `Saya perempuan usia 40 tahun, ada benjolan di lengan sudah 3 bulan, dokter menyarankan biopsi. Apakah biopsi sakit?` | Triase Perlu dokter, jawaban jujur bila sumber tidak menjawab, sitasi tetap valid |
 | Darurat | `saya sesak napas dan nyeri dada` | Red flag menangkap, kartu IGD langsung tanpa LLM/retrieval, 0 sitasi |
 
-Urutan presentasi 10 menit dan rencana cadangan bila kuota API habis ada di
-`docs/demo-guide.md`.
+Struktur 10 slide konten, style guide, naskah bicara, aksi per slide, dan rencana
+cadangan API ada di `docs/slides.md` dan `docs/demo-script.md`.
 
 ## Struktur proyek dan artefak
 
@@ -206,7 +206,8 @@ Urutan presentasi 10 menit dan rencana cadangan bila kuota API habis ada di
 | `app.py` | UI Streamlit: disclaimer, badge urgensi, intake JSON, sitasi, spinner saat memproses |
 | `docs/design.md` | Desain, arsitektur, protokol label, batasan |
 | `docs/evaluation.md` | Metrik, error analysis, keterbatasan, etika, pengembangan lanjutan |
-| `docs/demo-guide.md` | Panduan presentasi dan tiga kasus demo |
+| `docs/slides.md` | Struktur 10 slide konten, style guide, data chart dalam teks |
+| `docs/demo-script.md` | Naskah bicara, aksi per slide, timing 10 menit, fallback demo |
 | `scripts/evaluate.py` | Evaluasi 30 kasus jawaban (termasuk LLM judge) dan latensi 20 query |
 | `results/` | `ner_eval.json`, `retrieval_eval.json`, `triage_eval.json`, `answer_eval.json`, `answer_human.json`, `latency.json`, `triage_verify.csv`, `triage_weak.jsonl`, `answer_cases.md` |
 

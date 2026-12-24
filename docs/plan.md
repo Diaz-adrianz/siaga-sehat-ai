@@ -739,7 +739,7 @@ git commit -m "feat: Streamlit chat UI"
 ### Task 11: Answer evaluation, latency, and documents
 
 **Files:**
-- Create: `scripts/evaluate.py`, `docs/evaluation.md`, `docs/demo-guide.md`, `README.md`
+- Create: `scripts/evaluate.py`, `docs/evaluation.md`, `docs/slides.md`, `docs/demo-script.md`, `README.md`
 
 **Interfaces:**
 - Consumes: `Agent` (Task 9), `results/triage_verify.csv` (Task 4), `results/ner_eval.json` (Task 5), `results/retrieval_eval.json` (Task 6).
@@ -763,13 +763,13 @@ Read `results/answer_cases.md`, mark the 10 listed cases as supported or unsuppo
 
 Sections, in Indonesian: ringkasan metrik per tahap (table from `results/*.json`), error analysis per tahap (NER confusion and worst tokens, retrieval failure taxonomy, every under-triage case, unsupported answer claims), keterbatasan, etika dan keamanan, pengembangan lanjutan. Every number must come from a results file.
 
-- [ ] **Step 5: Write `docs/demo-guide.md` and `README.md`**
+- [ ] **Step 5: Write `docs/slides.md`, `docs/demo-script.md`, and `README.md`**
 
-`docs/demo-guide.md`: the author's own presentation timing and order, plus the three demo complaints and the cached-response fallback note. `README.md`: setup commands, env vars, how to retrain, how to run the app, how to rerun evaluation.
+`docs/slides.md` + `docs/demo-script.md`: slide structure with style guide and chart-able data as text, plus speaking script/actions per slide, three demo complaints, and cached-response fallback note. `README.md`: setup commands, env vars, how to retrain, how to run the app, how to rerun evaluation.
 
 - [ ] **Step 6: Commit**
 
 ```bash
 git add scripts/evaluate.py docs README.md
-git commit -m "docs: evaluation results, demo guide, README"
+git commit -m "docs: evaluation results, slides, script, README"
 ```

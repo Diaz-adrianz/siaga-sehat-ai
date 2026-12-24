@@ -219,8 +219,8 @@ Catatan metrik:
 ## 13. Demo
 
 Batas waktu presentasi bukan batasan desain. Urutan dan alokasi waktu demo dicatat
-terpisah di `docs/demo-guide.md` sebagai panduan untuk penulis, bukan sebagai bagian dari
-desain.
+terpisah di `docs/slides.md` dan `docs/demo-script.md` sebagai panduan untuk penulis,
+bukan sebagai bagian dari desain.
 
 ## 14. Deliverables
 

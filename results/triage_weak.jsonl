@@ -1,0 +1,600 @@
+{"id": "r2036", "kelas": "Mandiri", "alasan": "Cairan bening normal, luka sudah dibersihkan; rawat di rumah, pantau tanda infeksi."}
+{"id": "r1449", "kelas": "Perlu dokter", "alasan": "Gatal berbau pasca antibiotik curiga kandidiasis; perlu pemeriksaan dan terapi antijamur tepat."}
+{"id": "r0651", "kelas": "Perlu dokter", "alasan": "Abses perianal nyeri bernanah butuh pemeriksaan dan drainase dokter segera."}
+{"id": "r1102", "kelas": "Perlu dokter", "alasan": "Kemerahan dan mudah terbakar perlu diperiksa dokter untuk atur dosis retinoid."}
+{"id": "r0034", "kelas": "Perlu dokter", "alasan": "Dermatitis perioral butuh evaluasi dokter untuk terapi tepat, hindari steroid sendiri."}
+{"id": "r0401", "kelas": "Perlu dokter", "alasan": "Konsultasi lanjutan untuk rencana endoskopi, risiko, dan pemulihan sesuai kondisi."}
+{"id": "r0191", "kelas": "Perlu dokter", "alasan": "Sulit fokus persisten perlu evaluasi dokter untuk skrining ADHD atau gangguan belajar."}
+{"id": "r1734", "kelas": "Mandiri", "alasan": "Iritasi ringan akibat udara AC kering, bisa diatasi minum air, masker, pelembap."}
+{"id": "r1682", "kelas": "Perlu dokter", "alasan": "Nyeri berdenyut malam, menjalar ke kepala, curiga karies dalam atau abses akar."}
+{"id": "r0841", "kelas": "Perlu dokter", "alasan": "Sering kambuh perlu evaluasi, cek risiko reaksi berat, dan terapi antihistamin."}
+{"id": "r1185", "kelas": "Mandiri", "alasan": "Informasi edukatif pencegahan demensia, tanpa keluhan atau tanda bahaya."}
+{"id": "r1163", "kelas": "Perlu dokter", "alasan": "Bintik plus demam pada bayi 1 tahun curiga infeksi sekunder, perlu pemeriksaan segera."}
+{"id": "r1213", "kelas": "Mandiri", "alasan": "ASI encer normal (foremilk); tingkatkan frekuensi menyusu, pelekatan benar, hidrasi dan gizi."}
+{"id": "r0125", "kelas": "Perlu dokter", "alasan": "Bercak putih tepi tegas perlu pemeriksaan dokter untuk pastikan vitiligo atau sebab lain."}
+{"id": "r2109", "kelas": "Perlu dokter", "alasan": "Keluhan berulang perlu evaluasi penyebab fisik atau psikologis segera."}
+{"id": "r1152", "kelas": "Perlu dokter", "alasan": "Usia 18 bulan belum kata jelas; perlu evaluasi tumbuh kembang meski masih babbling."}
+{"id": "r0258", "kelas": "Perlu dokter", "alasan": "Insomnia baru pasca obat, perlu cek kandungan & ganti obat bersama dokter/apoteker."}
+{"id": "r1661", "kelas": "Perlu dokter", "alasan": "Konsultasi vaksin HPV usia 26 dan skrining serviks perlu dijadwalkan segera."}
+{"id": "r1736", "kelas": "Mandiri", "alasan": "Keluhan ringan tanpa gejala sakit, bisa diatasi dengan kebiasaan tidur dan hidrasi."}
+{"id": "r0266", "kelas": "Perlu dokter", "alasan": "Ada risiko ginjal, interaksi obat, dan efek samping; perlu konsultasi dosis & kondisi Anda."}
+{"id": "r0071", "kelas": "Perlu dokter", "alasan": "Ada darah setelah BAB, nyeri, dan benjolan internal perlu pemeriksaan dokter."}
+{"id": "r0270", "kelas": "Perlu dokter", "alasan": "Keluhan berulang terkait stres perlu evaluasi dokter untuk singkirkan IBS atau gangguan lambung."}
+{"id": "r0165", "kelas": "Mandiri", "alasan": "Keluhan umum, bisa diatur dengan makan malam cukup dan rutinitas tidur di rumah."}
+{"id": "r1278", "kelas": "Perlu dokter", "alasan": "Riwayat keluarga, perlu cek profil lipid dan evaluasi risiko dokter."}
+{"id": "r1525", "kelas": "Mandiri", "alasan": "Konsultasi kesuburan rutin, pola hidup sehat, pantau ovulasi; tak ada tanda bahaya."}
+{"id": "r1600", "kelas": "Mandiri", "alasan": "Keluhan manajemen waktu dan gaya hidup, tanpa tanda bahaya atau gejala penyakit akut."}
+{"id": "r0403", "kelas": "Perlu dokter", "alasan": "Hamil 7 bulan, nyeri punggung butuh pemeriksaan & anjuran parasetamol aman."}
+{"id": "r1642", "kelas": "Perlu dokter", "alasan": "Usia 38, cek spermiogram jika 1 tahun belum hamil; konsultasi dini dianjurkan."}
+{"id": "r1323", "kelas": "Mandiri", "alasan": "Keluhan pola makan, tanpa gejala bahaya; atur jadwal dan menu sendiri di rumah."}
+{"id": "r1865", "kelas": "Perlu dokter", "alasan": "Butuh konsultasi untuk pilih metode, pemasangan IUD, dan cek kesesuaian kondisi."}
+{"id": "r2066", "kelas": "Mandiri", "alasan": "Informasi edukatif persalinan normal, tanpa keluhan atau tanda bahaya ibu maupun janin."}
+{"id": "r1127", "kelas": "Perlu dokter", "alasan": "Sudah seminggu, merah dan panas; perlu pemeriksaan untuk bedakan iritasi atau konjungtivitis."}
+{"id": "r1327", "kelas": "Perlu dokter", "alasan": "Susah makan minum berisiko dehidrasi dan hiperemesis, perlu evaluasi dokter segera."}
+{"id": "r1180", "kelas": "Mandiri", "alasan": "Sendawa dan mual ringan umum saat hamil 4 bulan, bisa dipantau dengan perubahan pola makan."}
+{"id": "r2057", "kelas": "Perlu dokter", "alasan": "Bau tak sedap + gatal meski rajin keramas perlu evaluasi dokter untuk pastikan penyebabnya."}
+{"id": "r1755", "kelas": "Perlu dokter", "alasan": "Mimisan berulang saat pilek perlu diperiksa untuk evaluasi mukosa dan faktor pembekuan."}
+{"id": "r0164", "kelas": "Perlu dokter", "alasan": "Mampet lama tanpa lendir, ganggu tidur; perlu pemeriksaan THT untuk polip/septum."}
+{"id": "r1771", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi GERD vs globus, terutama jika mengganjal menetap atau makin berat."}
+{"id": "r1880", "kelas": "Perlu dokter", "alasan": "Kaku+nyeri rahang tiap bangun curiga TMJ/bruxism, perlu pemeriksaan dokter."}
+{"id": "r1340", "kelas": "Mandiri", "alasan": "Bayi 5 bulan, ASI eksklusif dulu; pantau tanda siap MPASI di usia 6 bulan."}
+{"id": "r1927", "kelas": "Perlu dokter", "alasan": "Ngilu berulang dan karies aktif perlu pemeriksaan, penambalan, serta evaluasi faktor risiko."}
+{"id": "r1006", "kelas": "Perlu dokter", "alasan": "Usia 47 dengan haid tidak teratur perlu evaluasi dokter, singkirkan penyebab lain sebelum terapi."}
+{"id": "r1073", "kelas": "Perlu dokter", "alasan": "Oligohidramnion 32 minggu butuh pemantauan USG dan CTG berkala meski tanpa kontraksi."}
+{"id": "r1444", "kelas": "Mandiri", "alasan": "Jarang berhubungan tak ganggu organ reproduksi; cukup pantau komunikasi dan keintiman pasangan."}
+{"id": "r1518", "kelas": "Perlu dokter", "alasan": "Inkontinensia sering mengganggu aktivitas, perlu konsultasi dokter untuk evaluasi penyebab."}
+{"id": "r1851", "kelas": "Perlu dokter", "alasan": "Jerawat parah meradang berisiko bekas, perlu dokter kulit untuk penanganan tepat."}
+{"id": "r2102", "kelas": "Perlu dokter", "alasan": "Bengkak berulang perlu evaluasi varises, jantung, ginjal, atau tiroid meski reda saat diangkat."}
+{"id": "r1167", "kelas": "Perlu dokter", "alasan": "Perih berulang setelah lemon, kemungkinan gastritis/GERD; perlu evaluasi dokter."}
+{"id": "r0630", "kelas": "Perlu dokter", "alasan": "Nyeri saat angkat, lemah, klik, gangguan aktivitas butuh pemeriksaan ortopedi."}
+{"id": "r1709", "kelas": "Mandiri", "alasan": "Jalan santai, Kegel, peregangan aman bertahap sesuai kondisi; pantau nyeri atau perdarahan."}
+{"id": "r0456", "kelas": "Mandiri", "alasan": "Nyeri muskuloskeletal, hilang saat diam, tanpa gejala jantung; kompres hangat dan pantau."}
+{"id": "r2078", "kelas": "Mandiri", "alasan": "Sariawan ringan tanpa tanda infeksi, bisa diobati dan dipantau di rumah."}
+{"id": "r0625", "kelas": "Perlu dokter", "alasan": "Mimisan berulang disertai mudah memar perlu evaluasi pembekuan darah segera."}
+{"id": "r1011", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi rencana olahraga & inhaler sebelum mulai rutin beraktivitas."}
+{"id": "r1410", "kelas": "Mandiri", "alasan": "Keluhan ringan akibat kafein; atur jeda 6 jam sebelum tidur dan pantau."}
+{"id": "r1229", "kelas": "Mandiri", "alasan": "Gejala putus kafein wajar, hilang beberapa hari hingga seminggu, rawat di rumah."}
+{"id": "r2155", "kelas": "Perlu dokter", "alasan": "Keluhan menetap tiap pagi, perlu evaluasi alergi atau sinusitis ringan."}
+{"id": "r2021", "kelas": "Perlu dokter", "alasan": "Cemas mengganggu tidur dan aktivitas pada ibu hamil, perlu konsultasi dokter."}
+{"id": "r1125", "kelas": "Perlu dokter", "alasan": "Nyeri tusuk dan kabur setelah mengucek, curiga abrasi kornea atau benda asing."}
+{"id": "r1651", "kelas": "Perlu dokter", "alasan": "Kesemutan sering di keempat ekstremitas perlu evaluasi B12, diabetes, dan saraf tepi."}
+{"id": "r1249", "kelas": "Perlu dokter", "alasan": "Nyeri berulang berjam-jam perlu diperiksa untuk singkirkan otitis eksterna."}
+{"id": "r0400", "kelas": "Perlu dokter", "alasan": "Nyeri menjalar ke tangan perlu evaluasi saraf dan resep terapi sesuai kondisi."}
+{"id": "r0171", "kelas": "Perlu dokter", "alasan": "Bau mulut persisten meski rajin sikat gigi perlu diperiksa dokter untuk cari penyebab lain."}
+{"id": "r1218", "kelas": "Perlu dokter", "alasan": "Nyeri TMJ menjalar ke telinga perlu pemeriksaan dokter untuk evaluasi sendi."}
+{"id": "r0809", "kelas": "Perlu dokter", "alasan": "Perlu pemeriksaan untuk bedakan overflow vs urge, cek retensi urine dan penyebabnya."}
+{"id": "r0666", "kelas": "Perlu dokter", "alasan": "Tantrum berulang, banting barang, sulit ditenangkan; perlu konsultasi psikolog/dokter anak."}
+{"id": "r0337", "kelas": "Perlu dokter", "alasan": "Tekanan darah masih tinggi meski rutin obat, perlu evaluasi dosis dan pola makan."}
+{"id": "r2019", "kelas": "Perlu dokter", "alasan": "Hipotensi ortostatik berulang perlu evaluasi penyebab seperti anemia atau gangguan hormon."}
+{"id": "r0732", "kelas": "Perlu dokter", "alasan": "Perlu cek darah untuk konfirmasi defisiensi B12, zat besi, dan vitamin C."}
+{"id": "r0402", "kelas": "Perlu dokter", "alasan": "Pusing berulang dengan pandangan gelap perlu cek tekanan darah, anemia, dan obat."}
+{"id": "r0845", "kelas": "Perlu dokter", "alasan": "Penyebab balanitis berbeda-beda; perlu pemeriksaan agar obat tepat, hindari salah pengobatan."}
+{"id": "r1694", "kelas": "Perlu dokter", "alasan": "Hamil trimester 2 dengan gula tinggi perlu evaluasi dan penanganan segera."}
+{"id": "r0548", "kelas": "Perlu dokter", "alasan": "Nyeri 3 hari masih tajam saat kunyah dan suhu, curiga pulpitis atau tambalan tinggi."}
+{"id": "r0264", "kelas": "Perlu dokter", "alasan": "Hamil 7 bulan dengan edema perlu cek TD dan urine untuk singkirkan preeklampsia."}
+{"id": "r1965", "kelas": "Perlu dokter", "alasan": "Turun 7 kg tanpa sebab perlu evaluasi dokter segera."}
+{"id": "r1837", "kelas": "Mandiri", "alasan": "Pertanyaan edukasi tumbuh kembang, tanpa keluhan atau tanda bahaya pada anak."}
+{"id": "r0780", "kelas": "Perlu dokter", "alasan": "Bengkak leher plus serak perlu USG dan TSH segera, singkirkan kompresi."}
+{"id": "r0333", "kelas": "Mandiri", "alasan": "Ikuti anjuran dokter, hindari eksfolian dan parfum, pakai pelembap lembut, pantau kemerahan."}
+{"id": "r1137", "kelas": "Perlu dokter", "alasan": "Ruam berulang perlu diperiksa untuk membedakan iritasi, jamur, atau infeksi bakteri."}
+{"id": "r1536", "kelas": "Mandiri", "alasan": "Kebiasaan gadget mengganggu tidur, tanpa gejala darurat; bisa atur sendiri dengan pemantauan."}
+{"id": "r0637", "kelas": "Perlu dokter", "alasan": "Benjolan mata perlu pemeriksaan langsung untuk bedakan bintitan/kalazion dan tentukan terapi."}
+{"id": "r1168", "kelas": "Mandiri", "alasan": "Biang keringat ringan akibat pakaian ketat, bisa diatasi dengan katun longgar dan kulit kering."}
+{"id": "r1439", "kelas": "Perlu dokter", "alasan": "Penurunan berat drastis tanpa diet bisa tanda hiperglikemia, tiroid, ginjal, atau infeksi; perlu evaluasi segera."}
+{"id": "r0902", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi andrologi untuk penentuan penyebab, terapi, dan opsi kesuburan."}
+{"id": "r0426", "kelas": "Perlu dokter", "alasan": "Jaundice, lemas, takikardia, sesak ringan butuh pemeriksaan darah segera, bukan mandiri."}
+{"id": "r0010", "kelas": "Perlu dokter", "alasan": "Lemah kaku kesemutan berulang berminggu-minggu perlu pemeriksaan saraf dan penyebabnya."}
+{"id": "r0499", "kelas": "Perlu dokter", "alasan": "Flu seminggu, telinga penuh cairan dan nyeri ringan, perlu cek otitis media."}
+{"id": "r0547", "kelas": "Perlu dokter", "alasan": "Bisul berulang, bernanah, gatal butuh pemeriksaan untuk infeksi bakteri/jamur dan terapi tepat."}
+{"id": "r1879", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi hormon, tiroid, dan metabolisme untuk penanganan yang tepat."}
+{"id": "r0724", "kelas": "Mandiri", "alasan": "Ukuran janin normal di 20 minggu; lanjut kontrol rutin dan pola sehat."}
+{"id": "r1586", "kelas": "Perlu dokter", "alasan": "Iritasi ringan mungkin wajar, tapi gatal+kemerahan perlu evaluasi sebelum ganti krim."}
+{"id": "r0452", "kelas": "Perlu dokter", "alasan": "Butuh evaluasi lanjutan untuk pastikan sementara atau permanen serta rencana terapi."}
+{"id": "r1128", "kelas": "Perlu dokter", "alasan": "Hamil trimester pertama, kembung berulang; hindari camphor berlebihan, konsultasi komposisi minyak ke dokter."}
+{"id": "r1157", "kelas": "Perlu dokter", "alasan": "Mimisan berulang 2x seminggu saat hamil perlu evaluasi dokter, meski belum darurat."}
+{"id": "r1141", "kelas": "Perlu dokter", "alasan": "Usia 3 tahun dengan risiko keterlambatan bicara perlu penilaian tumbuh kembang langsung."}
+{"id": "r0798", "kelas": "Mandiri", "alasan": "Efek samping progestin umum, ringan, membaik dalam 2–3 bulan; pantau gejala di rumah."}
+{"id": "r1286", "kelas": "Perlu dokter", "alasan": "Klaustrofobia mengganggu aktivitas; CBT dan terapi paparan perlu pendampingan profesional."}
+{"id": "r1940", "kelas": "Perlu dokter", "alasan": "Jerawat meradang tak membaik meski dirawat, butuh evaluasi dokter kulit untuk terapi tepat."}
+{"id": "r1541", "kelas": "Mandiri", "alasan": "Kolesterol tinggi tanpa gejala bisa diatasi dengan diet serat, olahraga, dan gaya hidup sehat di rumah."}
+{"id": "r1933", "kelas": "Mandiri", "alasan": "Keluhan lemas ringan akibat pola makan, bisa diatasi dengan tips gizi dan pemantauan mandiri."}
+{"id": "r0972", "kelas": "Perlu dokter", "alasan": "Lemas, pusing, capek persisten perlu cek anemia, tiroid, atau gangguan metabolik."}
+{"id": "r0782", "kelas": "Perlu dokter", "alasan": "Nyeri, kemerahan, bengkak pasca lepas kuku palsu curiga paronikia, butuh pemeriksaan dokter."}
+{"id": "r1587", "kelas": "Mandiri", "alasan": "Pergantian gigi susu normal usia 6 tahun; biarkan tanggal sendiri, pantau kebersihan gigi."}
+{"id": "r1617", "kelas": "Mandiri", "alasan": "Pemula tanpa keluhan, cukup gerakan sederhana, pemanasan, dan pantau respons tubuh di rumah."}
+{"id": "r1666", "kelas": "Mandiri", "alasan": "Vitamin B larut air; aman sesuai dosis, pantau kesemutan atau mual bila berlebih."}
+{"id": "r0383", "kelas": "Mandiri", "alasan": "Informasi edukatif tumbuh kembang, tanpa keluhan atau tanda bahaya."}
+{"id": "r2044", "kelas": "Mandiri", "alasan": "Siklus teratur, info ovulasi hari ke-14 cukup untuk panduan mandiri di rumah."}
+{"id": "r0686", "kelas": "Perlu dokter", "alasan": "Sudah terdiagnosis; perlu kontrol berkala dan USG sesuai anjuran dokter."}
+{"id": "r2154", "kelas": "Perlu dokter", "alasan": "Menggigil berulang tanpa demam perlu cek gula, tiroid, anemia."}
+{"id": "r1411", "kelas": "Mandiri", "alasan": "Edukasi pencegahan osteoporosis, tanpa keluhan atau tanda bahaya saat ini."}
+{"id": "r1087", "kelas": "Perlu dokter", "alasan": "Gejala pasca gegar otak perlu evaluasi dokter, meski ringan dan belum darurat."}
+{"id": "r1904", "kelas": "Mandiri", "alasan": "Kenaikan berat terkait kurang tidur, tanpa tanda bahaya; atur jadwal tidur 7-9 jam."}
+{"id": "r1419", "kelas": "Perlu dokter", "alasan": "Hamil 8 minggu, muntah hebat sulit makan, butuh pemeriksaan dan suplemen sesuai kondisi."}
+{"id": "r0869", "kelas": "Mandiri", "alasan": "Bayi sehat, baru MPASI; tips posisi tegak dan tekstur lembut bisa diterapkan di rumah."}
+{"id": "r1943", "kelas": "Mandiri", "alasan": "Konsultasi edukatif preventif, tanpa keluhan atau tanda bahaya, bisa diterapkan mandiri di rumah."}
+{"id": "r1662", "kelas": "Mandiri", "alasan": "Gingivitis gravidarum umum, rawat sikat lembut, floss perlahan, kumur air garam hangat."}
+{"id": "r1010", "kelas": "Perlu dokter", "alasan": "Orlistat butuh resep, evaluasi IMT, dan pemantauan efek samping pencernaan."}
+{"id": "r0557", "kelas": "Perlu dokter", "alasan": "Sesak napas baru saat aktivitas ringan perlu evaluasi jantung, paru, dan darah segera."}
+{"id": "r1555", "kelas": "Perlu dokter", "alasan": "Tanya gejala awal asam urat; perlu cek kadar dan evaluasi dokter."}
+{"id": "r0588", "kelas": "Mandiri", "alasan": "Pegal ringan akibat duduk lama, tanpa tanda bahaya, bisa peregangan di meja."}
+{"id": "r0433", "kelas": "Perlu dokter", "alasan": "Sudah ada anjuran dokter; perlu konsultasi lanjutan untuk pas helm dan pemantauan."}
+{"id": "r0375", "kelas": "Mandiri", "alasan": "Dermatitis seboroik ringan, tanpa merah atau luka, bisa dirawat dengan sabun lembut dan pelembap."}
+{"id": "r0889", "kelas": "Perlu dokter", "alasan": "Benjolan testis perlu pemeriksaan langsung/USG untuk menyingkirkan kanker atau infeksi."}
+{"id": "r1906", "kelas": "Perlu dokter", "alasan": "Mimisan berulang 2–3x/minggu tanpa sebab jelas perlu evaluasi pembekuan darah."}
+{"id": "r1508", "kelas": "Perlu dokter", "alasan": "Nyeri perut kanan atas pasca makan berlemak curiga batu empedu, perlu USG dan pemeriksaan dokter."}
+{"id": "r0960", "kelas": "Perlu dokter", "alasan": "Vertigo berulang/berat pada remaja perlu evaluasi penyebab, meski sudah membaik."}
+{"id": "r0696", "kelas": "Perlu dokter", "alasan": "Nyeri saat angkat lengan berisiko cedera rotator cuff, perlu pemeriksaan dokter."}
+{"id": "r1023", "kelas": "Perlu dokter", "alasan": "Demam, nyeri perut bawah, keputihan bau pasca melahirkan curiga endometritis, butuh antibiotik segera."}
+{"id": "r0875", "kelas": "Perlu dokter", "alasan": "Keluhan tekanan emosional berulang perlu konsultasi psikolog/dokter untuk penilaian pola hubungan."}
+{"id": "r1644", "kelas": "Mandiri", "alasan": "Tunggu 6 bulan sesuai WHO/IDAI; ASI cukup, hindari risiko tersedak, alergi, dan gangguan cerna."}
+{"id": "r1348", "kelas": "Mandiri", "alasan": "Keluhan ringan akibat lembap, bisa diatasi dengan kebersihan helm dan rambut."}
+{"id": "r0388", "kelas": "Mandiri", "alasan": "Edukasi gizi umum, tanpa keluhan atau tanda kekurangan vitamin."}
+{"id": "r1171", "kelas": "Perlu dokter", "alasan": "Hamil 7 bulan, gatal malam bisa jamur atau infeksi; perlu pemeriksaan flora vagina."}
+{"id": "r0556", "kelas": "Perlu dokter", "alasan": "Frekuensi beberapa kali seminggu perlu evaluasi narkolepsi atau gangguan tidur lain."}
+{"id": "r1985", "kelas": "Perlu dokter", "alasan": "Bisul berisi nanah pada anak perlu diperiksa dokter untuk hindari penyebaran infeksi."}
+{"id": "r0624", "kelas": "Perlu dokter", "alasan": "Keluhan berlanjut perlu evaluasi hormon, obat, atau penyebab medis lain."}
+{"id": "r0585", "kelas": "Perlu dokter", "alasan": "Dugaan rhinitis alergi perlu konfirmasi dan penentuan alergen oleh dokter."}
+{"id": "r1363", "kelas": "Perlu dokter", "alasan": "Benjolan di penis bisa menyerupai IMS/kutil; perlu pemeriksaan dokter untuk memastikan penyebabnya."}
+{"id": "r1761", "kelas": "Perlu dokter", "alasan": "Nyeri menjalar ke paha, kesemutan, memburuk saat duduk/membungkuk perlu pemeriksaan saraf."}
+{"id": "r1664", "kelas": "Perlu dokter", "alasan": "Vertigo, tinnitus, dan penurunan pendengaran perlu evaluasi THT segera untuk menyingkirkan Meniere."}
+{"id": "r2053", "kelas": "Perlu dokter", "alasan": "Hamil 7 bulan, nyeri ambeien mengganggu duduk; perlu pemeriksaan dokter kandungan untuk teraman."}
+{"id": "r1334", "kelas": "Perlu dokter", "alasan": "Nyeri berulang pasca-ejakulasi perlu evaluasi prostatitis atau infeksi, meski tanpa darah maupun demam."}
+{"id": "r0224", "kelas": "Mandiri", "alasan": "Konsultasi informasi sunscreen aman kehamilan, tanpa keluhan atau tanda bahaya."}
+{"id": "r1043", "kelas": "Mandiri", "alasan": "Jerawat remaja ringan, bisa rawat sendiri pakai produk non-comedogenic dan pantau."}
+{"id": "r1735", "kelas": "Mandiri", "alasan": "Iritasi ringan akibat sabun antiseptik; atur cuci tangan, pakai pelembap bebas pewangi."}
+{"id": "r1036", "kelas": "Perlu dokter", "alasan": "Sariawan berulang, luka gesek, risiko gingivitis dan bau mulut butuh pemeriksaan dokter gigi."}
+{"id": "r0372", "kelas": "Perlu dokter", "alasan": "Cemas berlebih mengganggu tidur; perlu konsultasi dokter kandungan untuk evaluasi dan penanganan."}
+{"id": "r2026", "kelas": "Perlu dokter", "alasan": "Pusing berputar berulang perlu evaluasi telinga, migrain, atau anemia."}
+{"id": "r0837", "kelas": "Perlu dokter", "alasan": "Hipertensi kehamilan butuh pemantauan dan keputusan persalinan oleh dokter."}
+{"id": "r0392", "kelas": "Mandiri", "alasan": "Keluhan wajar kurang tidur menyusui; atur istirahat, gizi, dan minta bantuan keluarga."}
+{"id": "r0763", "kelas": "Perlu dokter", "alasan": "Butuh konsultasi dan pemeriksaan panggul, USG, serta tes darah sebelum program hamil."}
+{"id": "r0382", "kelas": "Perlu dokter", "alasan": "Luka dalam telinga dengan cairan berisiko infeksi, perlu pemeriksaan dokter."}
+{"id": "r1289", "kelas": "Perlu dokter", "alasan": "Bipolar butuh penyesuaian terapi obat dan pemantauan dokter, meski teknik mandiri membantu."}
+{"id": "r0955", "kelas": "Perlu dokter", "alasan": "Nyeri lambung berulang pasca obat butuh evaluasi dosis, alternatif, atau pelindung lambung."}
+{"id": "r1790", "kelas": "Perlu dokter", "alasan": "Sudah tak kuat minum, risiko dehidrasi; butuh pemeriksaan dan terapi segera."}
+{"id": "r0962", "kelas": "Perlu dokter", "alasan": "Eksim kambuh berulang perlu pemeriksaan untuk resep obat yang tepat."}
+{"id": "r0445", "kelas": "Perlu dokter", "alasan": "Riwayat kolesterol tinggi, perlu cek lipid dan interaksi obat sebelum suplemen."}
+{"id": "r1513", "kelas": "Mandiri", "alasan": "Hiperpigmentasi pasca-luka stabil, bisa dirawat krim pencerah dan tabir surya di rumah."}
+{"id": "r2116", "kelas": "Mandiri", "alasan": "Konsultasi promil, tanpa gejala infeksi; terapkan higienitas kucing dan cuci tangan."}
+{"id": "r0739", "kelas": "Perlu dokter", "alasan": "Hamil kembar risiko prematur dan hipertensi; wajib konsultasi dokter kandungan sebelum bepergian."}
+{"id": "r1013", "kelas": "Mandiri", "alasan": "Jerawat remaja umum, nyeri ringan, bisa dirawat mandi bersih dan pakaian longgar."}
+{"id": "r0709", "kelas": "Perlu dokter", "alasan": "Dorongan eksibisionis butuh evaluasi psikolog/psikiater segera, jangan tunggu terjadi pelanggaran."}
+{"id": "r1079", "kelas": "Mandiri", "alasan": "Nyeri otot ringan akibat postur duduk, salep topikal aman dipakai sesuai aturan."}
+{"id": "r0558", "kelas": "Mandiri", "alasan": "Konsultasi edukasi diet, tanpa keluhan atau tanda bahaya medis."}
+{"id": "r0167", "kelas": "Perlu dokter", "alasan": "Riwayat HPV risiko tinggi; perlu skrining Pap/HPV dan konsultasi dokter, bukan darurat."}
+{"id": "r0501", "kelas": "Perlu dokter", "alasan": "Hamil kembar butuh pemantauan gizi dan berat badan oleh dokter spesialis."}
+{"id": "r2069", "kelas": "Mandiri", "alasan": "Jerawat ringan pasca make up, bisa diatasi dengan pembersihan dan pemantauan di rumah."}
+{"id": "r1881", "kelas": "Perlu dokter", "alasan": "Konsultasi bedah plastik untuk evaluasi risiko, kesesuaian, dan alternatif penurunan berat badan."}
+{"id": "r0534", "kelas": "Perlu dokter", "alasan": "Ruam berulang tak membaik, butuh pemeriksaan untuk salep aman sesuai penyebab."}
+{"id": "r1067", "kelas": "Perlu dokter", "alasan": "Rahang pegal, suara gesekan, perlu evaluasi gigitan dan kemungkinan sleep apnea."}
+{"id": "r1161", "kelas": "Perlu dokter", "alasan": "Sembelit pascaoperasi prostat pada lansia perlu evaluasi obat dan komplikasi."}
+{"id": "r0014", "kelas": "Perlu dokter", "alasan": "Nyeri kaki saat jalan dicurigai PAD, perlu ABI dan evaluasi dokter segera."}
+{"id": "r1431", "kelas": "Mandiri", "alasan": "Keriput faktor usia dan genetik, tak ada tanda bahaya; rawat kulit di rumah."}
+{"id": "r0516", "kelas": "Perlu dokter", "alasan": "Tinnitus mendadak dengan penurunan pendengaran perlu pemeriksaan THT segera."}
+{"id": "r1952", "kelas": "Mandiri", "alasan": "Normal pada pubertas usia 11–15 tahun, cukup mandi dan ganti pakaian."}
+{"id": "r0166", "kelas": "Mandiri", "alasan": "Informasi edukatif umum, tanpa keluhan atau tanda bahaya, bisa diterapkan sendiri."}
+{"id": "r0063", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi penyebab fisik/hormonal sebelum terapi, usia 35 dengan gejala berulang."}
+{"id": "r0268", "kelas": "Mandiri", "alasan": "Aman harian, cukup protein, variasikan porsi dan sumber lain."}
+{"id": "r0525", "kelas": "Perlu dokter", "alasan": "Hasil sperma buruk perlu evaluasi dokter sebelum suplemen jangka panjang."}
+{"id": "r0050", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi onkologi untuk rencana radioterapi dan pemantauan efek samping."}
+{"id": "r0041", "kelas": "Perlu dokter", "alasan": "Sudah divonis hernia, perlu konsultasi bedah anak untuk rencana operasi dan persiapan."}
+{"id": "r1730", "kelas": "Perlu dokter", "alasan": "Sakit kepala 2 minggu dengan leher kaku perlu pemeriksaan untuk singkirkan penyebab servikal atau hipertensi."}
+{"id": "r0815", "kelas": "Perlu dokter", "alasan": "Perokok dengan promil perlu konsultasi dosis & evaluasi sperma bersama dokter."}
+{"id": "r0321", "kelas": "Perlu dokter", "alasan": "Bercak putih makin jelas perlu pemeriksaan langsung untuk bedakan panu, vitiligo, atau sebab lain."}
+{"id": "r1936", "kelas": "Perlu dokter", "alasan": "Usia 52 dengan hipertensi perlu persetujuan dokter sebelum mulai olahraga rutin."}
+{"id": "r0289", "kelas": "Mandiri", "alasan": "Panu ringan, tanpa gatal hebat atau infeksi, bisa dirawat mandi teratur dan pakaian kering."}
+{"id": "r0035", "kelas": "Mandiri", "alasan": "Konsultasi edukatif, tanpa gejala darurat; hindari angkat berat, mengejan, bersepeda lama."}
+{"id": "r1295", "kelas": "Perlu dokter", "alasan": "Haid tidak teratur perlu evaluasi untuk singkirkan PCOS, tiroid, atau gangguan hormon lain."}
+{"id": "r1951", "kelas": "Mandiri", "alasan": "Informasi edukatif, tanpa keluhan akut atau tanda bahaya yang perlu ditangani segera."}
+{"id": "r2103", "kelas": "Mandiri", "alasan": "Efek samping umum zat besi; atur air, serat, jadwal minum, pantau gejala."}
+{"id": "r2048", "kelas": "Perlu dokter", "alasan": "Nyeri testis 2 hari mengganggu aktivitas, perlu urologi untuk singkirkan varikokel/epididimitis."}
+{"id": "r0313", "kelas": "Perlu dokter", "alasan": "Wasir derajat 4, nyeri, sulit BAB; perlu pemeriksaan bedah segera."}
+{"id": "r0795", "kelas": "Mandiri", "alasan": "Pola menyusu sering normal pada bayi muda; istirahat siang, gizi, hidrasi cukup, pantau tanda bahaya."}
+{"id": "r1859", "kelas": "Perlu dokter", "alasan": "Serak >2 minggu perlu pemeriksaan pita suara, kemungkinan GERD, alergi, atau laringitis kronis."}
+{"id": "r0103", "kelas": "Perlu dokter", "alasan": "Tanyakan ulang TTGO ke dokter kandungan sesuai risiko dan tanda klinis trimester 3."}
+{"id": "r0825", "kelas": "Perlu dokter", "alasan": "2 bulan pasca melahirkan, butuh penyesuaian kalori dan pemantauan ASI bersama dokter/bidan."}
+{"id": "r1756", "kelas": "Mandiri", "alasan": "Hanya bertanya edukasi, tanpa keluhan atau gejala stroke aktif."}
+{"id": "r2146", "kelas": "Mandiri", "alasan": "Konsultasi gizi umum, tanpa gejala bahaya, bisa dipandu sendiri dan dipantau."}
+{"id": "r0039", "kelas": "Perlu dokter", "alasan": "Bukti efektivitas masih terbatas; konsultasi dosis dan interaksi obat kolesterol diperlukan."}
+{"id": "r0847", "kelas": "Perlu dokter", "alasan": "Hamil muda, diare 5x/hari 2 hari, risiko dehidrasi dan obat perlu arahan dokter."}
+{"id": "r1885", "kelas": "Mandiri", "alasan": "Stres ringan akibat tugas, tanpa tanda bahaya, bisa dikelola di rumah."}
+{"id": "r0904", "kelas": "Perlu dokter", "alasan": "Kering mengelupas tak membaik meski pelembap, perlu evaluasi dokter kulit."}
+{"id": "r0768", "kelas": "Perlu dokter", "alasan": "Kepala berat dan blank berulang perlu evaluasi kecemasan atau gangguan tidur."}
+{"id": "r0535", "kelas": "Mandiri", "alasan": "Keluhan ringan, tanpa perdarahan atau nyeri hebat; atur diet serat dan hindari pedas."}
+{"id": "r0399", "kelas": "Perlu dokter", "alasan": "Kram berulang hingga sulit digerakkan perlu evaluasi saraf/otot."}
+{"id": "r0538", "kelas": "Perlu dokter", "alasan": "Perlu cek faktor risiko dan rencana pemantauan kolesterol bersama dokter."}
+{"id": "r1737", "kelas": "Mandiri", "alasan": "Edukasi pencegahan hipertensi, tanpa keluhan atau tanda bahaya saat ini."}
+{"id": "r0773", "kelas": "Mandiri", "alasan": "Lepas kuku palsu, bersihkan lem, biarkan bernapas; pantau nyeri, bau, atau menebal."}
+{"id": "r2002", "kelas": "Mandiri", "alasan": "Aman untuk orang sehat; pantau jika kembung, mual, atau riwayat maag/GERD."}
+{"id": "r0590", "kelas": "Perlu dokter", "alasan": "Nyeri hilang timbul seminggu meski ringan, perlu pemeriksaan untuk singkirkan iritasi saraf atau sendi panggul."}
+{"id": "r1401", "kelas": "Perlu dokter", "alasan": "Kenaikan berat cepat tanpa perubahan makan perlu cek tiroid, insulin, kortisol."}
+{"id": "r0156", "kelas": "Perlu dokter", "alasan": "Butuh konfirmasi diagnosis dan pilihan terapi non-bedah yang aman."}
+{"id": "r0627", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi dosis, fungsi ginjal, dan pilihan obat oleh dokter."}
+{"id": "r1738", "kelas": "Perlu dokter", "alasan": "Galaktorea spontan tanpa hamil perlu evaluasi prolaktin dan penyebab hormonal."}
+{"id": "r0406", "kelas": "Perlu dokter", "alasan": "Perih berulang pasca hubungan curiga ISK, perlu pemeriksaan urine dan terapi."}
+{"id": "r1925", "kelas": "Perlu dokter", "alasan": "Keluhan menetap meski tidur cukup, perlu evaluasi stres, mood, atau penyebab medis lain."}
+{"id": "r0466", "kelas": "Perlu dokter", "alasan": "Tambalan copot, ngilu saat suhu ekstrem, risiko lubang makin dalam atau infeksi."}
+{"id": "r1512", "kelas": "Perlu dokter", "alasan": "Varises muda perlu evaluasi katup vena, risiko trombosis, dan pilihan terapi."}
+{"id": "r1558", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif umum, tanpa keluhan atau tanda bahaya pada anak."}
+{"id": "r0617", "kelas": "Mandiri", "alasan": "Informasi edukatif suplemen, tanpa keluhan atau tanda bahaya, cukup dipantau sendiri."}
+{"id": "r1670", "kelas": "Perlu dokter", "alasan": "Riwayat stroke, hipertensi tak terkontrol, butuh evaluasi dan penyesuaian terapi segera."}
+{"id": "r0568", "kelas": "Perlu dokter", "alasan": "Bayi 8 bulan, rewel, susah tidur, nafsu makan turun; perlu dokter untuk obat gatal aman."}
+{"id": "r0135", "kelas": "Perlu dokter", "alasan": "Nyeri makin hebat dan bernanah menandakan infeksi, perlu pemeriksaan dokter segera."}
+{"id": "r0926", "kelas": "Perlu dokter", "alasan": "Jenis batu belum diketahui; pantangan oksalat harus disesuaikan hasil analisis batu dan anjuran dokter operasi."}
+{"id": "r2107", "kelas": "Mandiri", "alasan": "Mastalgia siklik wajar akibat hormon, membaik setelah haid, bisa dirawat sendiri."}
+{"id": "r0232", "kelas": "Perlu dokter", "alasan": "Sudah didiagnosis dan dianjurkan operasi; perlu konsultasi lanjutan untuk metode, risiko, dan pemulihan."}
+{"id": "r1519", "kelas": "Perlu dokter", "alasan": "Sumbat sebelah 2 minggu, ganggu tidur, perlu pemeriksaan THT untuk singkirkan polip/septum."}
+{"id": "r1492", "kelas": "Perlu dokter", "alasan": "Sariawan nyeri hebat 2 minggu tak sembuh, perlu evaluasi infeksi atau penyakit mendasari."}
+{"id": "r1957", "kelas": "Mandiri", "alasan": "Sakit kepala ringan, info dosis jelas, bisa rawat sendiri sesuai aturan pakai."}
+{"id": "r0685", "kelas": "Perlu dokter", "alasan": "Benjolan payudara perlu diperiksa dokter untuk memastikan jinak, meski cirinya mengarah fibroadenoma."}
+{"id": "r0185", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif umum, tanpa keluhan akut atau tanda bahaya saat ini."}
+{"id": "r1975", "kelas": "Perlu dokter", "alasan": "Gusi berdarah berulang perlu pemeriksaan dokter gigi untuk evaluasi gingivitis dan penyebab lain."}
+{"id": "r0900", "kelas": "Perlu dokter", "alasan": "Insomnia berlanjut, perlu evaluasi dosis, interaksi, dan efek samping valerian."}
+{"id": "r1045", "kelas": "Perlu dokter", "alasan": "Perih, bercak putih, butuh krim antijamur tepat sesuai pemeriksaan dokter."}
+{"id": "r0334", "kelas": "Mandiri", "alasan": "Keluhan umum, tanpa tanda bahaya; atur tidur, stres, dan pola makan di rumah."}
+{"id": "r1383", "kelas": "Perlu dokter", "alasan": "Cairan kuning kental dan merah pada anak 4 tahun curiga konjungtivitis bakteri, perlu pemeriksaan untuk antibiotik."}
+{"id": "r0169", "kelas": "Perlu dokter", "alasan": "Sudah beberapa hari tak membaik meski pakai tetes mata; perlu pemeriksaan dokter mata segera."}
+{"id": "r1941", "kelas": "Perlu dokter", "alasan": "Nyeri kanan bawah 3 hari, mual, nyeri gerak: curiga apendisitis, perlu pemeriksaan segera."}
+{"id": "r0987", "kelas": "Perlu dokter", "alasan": "Nyeri testis pasca angkat beban perlu pemeriksaan untuk singkirkan varikokel atau cedera."}
+{"id": "r0284", "kelas": "Perlu dokter", "alasan": "Nyeri beberapa hari tanpa benjolan perlu evaluasi, meski sering hormonal, untuk singkirkan penyebab lain."}
+{"id": "r2049", "kelas": "Perlu dokter", "alasan": "Sleepwalking dan mengigau perlu evaluasi dokter untuk singkirkan penyebab lain."}
+{"id": "r0626", "kelas": "Perlu dokter", "alasan": "Hamil 7 bulan, nyeri dan berdarah perlu pemeriksaan dokter untuk terapi aman janin."}
+{"id": "r1795", "kelas": "Perlu dokter", "alasan": "Gatal dan gumpalan putih kental mengarah kandidiasis; perlu terapi antijamur aman untuk hamil."}
+{"id": "r0260", "kelas": "Perlu dokter", "alasan": "Hiperpigmentasi progresif tanpa nyeri perlu pemeriksaan untuk singkirkan gangguan metabolik."}
+{"id": "r0009", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi dokter untuk pilih jenis, dosis, dan pantau efek samping terapi."}
+{"id": "r1253", "kelas": "Mandiri", "alasan": "Gatal ringan akibat ambeien bisa diatasi air, kompres dingin, dan serat di rumah."}
+{"id": "r0938", "kelas": "Perlu dokter", "alasan": "Kering tak membaik meski lip balm, terkait obat; perlu cek penyebab dan penyesuaian terapi."}
+{"id": "r1846", "kelas": "Darurat", "alasan": "Kejang demam usia 2 tahun perlu evaluasi IGD segera, terutama jika berulang atau >5 menit."}
+{"id": "r0830", "kelas": "Mandiri", "alasan": "Picky eater usia 4 tahun, tanpa tanda bahaya; bisa dibiasakan di rumah dengan pantauan."}
+{"id": "r0655", "kelas": "Darurat", "alasan": "Lemas, jantung berdebar, kaku otot berisiko aritmia hiperkalemia; perlu EKG dan cek kalium segera."}
+{"id": "r1380", "kelas": "Mandiri", "alasan": "Aman pada orang sehat; pilih air suhu ruang jika lambung sensitif."}
+{"id": "r1626", "kelas": "Mandiri", "alasan": "Kaku otot akibat duduk lama, tanpa gejala saraf; aman ditangani peregangan dan ergonomi di rumah."}
+{"id": "r1338", "kelas": "Perlu dokter", "alasan": "Gatal, kemerahan, perih bisa infeksi jamur/eksim; perlu pemeriksaan untuk terapi tepat."}
+{"id": "r0952", "kelas": "Perlu dokter", "alasan": "Penurunan berat badan pada anak 12 tahun perlu evaluasi dokter, bukan sekadar maag."}
+{"id": "r0713", "kelas": "Darurat", "alasan": "Nyeri dada kiri menjalar lengan, meski hilang sendiri, berisiko jantung; segera ke IGD."}
+{"id": "r0005", "kelas": "Perlu dokter", "alasan": "Fistula ani berbulan-bulan jarang sembuh tanpa tindakan; perlu evaluasi dokter untuk pilihan terapi."}
+{"id": "r0283", "kelas": "Perlu dokter", "alasan": "Kantuk berat persisten perlu evaluasi dosis, jenis magnesium, dan kemungkinan penyebab lain."}
+{"id": "r1633", "kelas": "Perlu dokter", "alasan": "Naik 6 kg/2 bulan tanpa sebab perlu cek hormon, cairan, dan obat."}
+{"id": "r0461", "kelas": "Perlu dokter", "alasan": "Benjolan vagina saat berdiri/angkat beban curiga prolaps; perlu pemeriksaan dokter untuk penentuan terapi."}
+{"id": "r1926", "kelas": "Perlu dokter", "alasan": "Inkontinensia stres usia 45 perlu evaluasi dokter untuk singkirkan ISK, diabetes, atau kelainan hormon."}
+{"id": "r1230", "kelas": "Mandiri", "alasan": "Tanda awal dehidrasi ringan; minum air bertahap, istirahat, pantau gejala."}
+{"id": "r0344", "kelas": "Mandiri", "alasan": "Batuk kering ringan dipicu udara dingin, tanpa sesak atau demam, bisa dirawat di rumah."}
+{"id": "r0011", "kelas": "Perlu dokter", "alasan": "Kalazion besar sudah berbulan, perlu pemeriksaan dokter untuk evaluasi dan opsi terapi."}
+{"id": "r0919", "kelas": "Perlu dokter", "alasan": "Kram sering kambuh meski pijat & ubah posisi; perlu cek elektrolit, obat, atau penyebab medis lain."}
+{"id": "r0520", "kelas": "Perlu dokter", "alasan": "Gatal membandel, lecet, menghitam meski sudah pakai ketoconazole; perlu pemeriksaan untuk infeksi bakteri atau dermatitis."}
+{"id": "r1963", "kelas": "Perlu dokter", "alasan": "Mati rasa berulang perlu evaluasi ulang, cek kelemahan otot dan penyesuaian terapi."}
+{"id": "r0700", "kelas": "Mandiri", "alasan": "Niat berhenti, tanpa gejala bahaya; strategi perilaku bisa dipraktikkan sendiri di rumah."}
+{"id": "r0698", "kelas": "Perlu dokter", "alasan": "Kolesterol 245 mg/dL butuh penilaian risiko dokter sebelum hanya diet."}
+{"id": "r0246", "kelas": "Mandiri", "alasan": "Informasi edukatif, tanpa gejala iritasi berat; cukup pakai sunscreen SPF30 dan hindari matahari."}
+{"id": "r1119", "kelas": "Perlu dokter", "alasan": "Kebas wajah plus lemas anggota gerak perlu evaluasi saraf segera, meski tanpa gejala stroke."}
+{"id": "r0911", "kelas": "Perlu dokter", "alasan": "Nyeri berhari-hari, memburuk saat napas dalam, tanpa cedera, perlu evaluasi paru/empedu."}
+{"id": "r1455", "kelas": "Perlu dokter", "alasan": "Demam tanpa sebab, lemas, nyeri sendi berulang perlu evaluasi dokter segera."}
+{"id": "r0465", "kelas": "Perlu dokter", "alasan": "Perih satu minggu pasca-LASIK perlu kontrol untuk evaluasi kornea dan terapi."}
+{"id": "r1453", "kelas": "Perlu dokter", "alasan": "Sudah terdiagnosis anemia; perlu tindak lanjut pemeriksaan penyebab dan terapi zat besi."}
+{"id": "r0302", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif umum, tanpa keluhan atau tanda bahaya yang memerlukan tindakan medis segera."}
+{"id": "r0353", "kelas": "Perlu dokter", "alasan": "Hamil 5 bulan, heartburn sering kambuh meski sudah teratasi mandiri; perlu evaluasi obat aman."}
+{"id": "r0029", "kelas": "Perlu dokter", "alasan": "Benjolan nyeri pasca-cabut perlu diperiksa dokter untuk singkirkan infeksi lanjutan."}
+{"id": "r1616", "kelas": "Mandiri", "alasan": "Konsultasi edukatif gaya hidup sehat, tanpa keluhan atau tanda bahaya medis."}
+{"id": "r0523", "kelas": "Perlu dokter", "alasan": "Insomnia berlangsung berminggu-minggu, perlu evaluasi dokter untuk atasi penyebab dan pilih terapi aman."}
+{"id": "r1478", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi jadwal vaksin, skrining, dan penanganan efek samping di fasilitas kesehatan."}
+{"id": "r0225", "kelas": "Mandiri", "alasan": "Fibroadenoma jinak, tak ada pantangan mutlak; pola makan sehat cukup dipantau mandiri."}
+{"id": "r1069", "kelas": "Perlu dokter", "alasan": "Sudah berbulan-bulan, gatal parah, tak membaik meski ganti sampo; perlu evaluasi dokter kulit."}
+{"id": "r1530", "kelas": "Mandiri", "alasan": "Keluhan ringan, bisa pilih non-comedogenic dan pantau reaksi kulit di rumah."}
+{"id": "r0844", "kelas": "Mandiri", "alasan": "Basah pasca-puput normal bila tak ada kemerahan, bau, nanah, atau demam; rawat kering dan pantau."}
+{"id": "r0706", "kelas": "Perlu dokter", "alasan": "Endometritis butuh antibiotik tuntas dan kontrol kandungan untuk cegah adhesi serta pantau kesuburan."}
+{"id": "r1538", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi penyebab, kemungkinan hipotensi ortostatik, anemia, atau gangguan telinga dalam."}
+{"id": "r1350", "kelas": "Mandiri", "alasan": "Diare mendadak tanpa tanda bahaya bisa dirawat di rumah dengan oralit dan pantau dehidrasi."}
+{"id": "r0415", "kelas": "Perlu dokter", "alasan": "Nyeri berulang berjam-jam perlu pemeriksaan untuk evaluasi infeksi, iritasi, atau vulvodynia."}
+{"id": "r0065", "kelas": "Perlu dokter", "alasan": "Nyeri hebat endometriosis butuh evaluasi dan obat resep; jawaban terpotong, risiko efek samping OAINS."}
+{"id": "r1312", "kelas": "Perlu dokter", "alasan": "Usia 3 tahun belum lancar bicara perlu evaluasi dokter untuk skrining perkembangan."}
+{"id": "r1713", "kelas": "Mandiri", "alasan": "Keluhan ringan, tanpa gejala bahaya; atur porsi dan jadwal makan malam."}
+{"id": "r0779", "kelas": "Perlu dokter", "alasan": "Perlu konfirmasi pemeriksaan pencitraan spesifik dan evaluasi gejala oleh dokter jantung."}
+{"id": "r0467", "kelas": "Perlu dokter", "alasan": "Bau busuk beberapa minggu dengan lendir kental curiga sinusitis kronis, perlu pemeriksaan THT."}
+{"id": "r1465", "kelas": "Perlu dokter", "alasan": "Butuh penyesuaian dosis insulin dan edukasi carb counting oleh dokter/ahli gizi."}
+{"id": "r1322", "kelas": "Mandiri", "alasan": "Tanya tips pencegahan flu, tanpa gejala sakit saat ini."}
+{"id": "r0701", "kelas": "Perlu dokter", "alasan": "Aturan dosis camilan berlemak terpotong; perlu konfirmasi dokter/apoteker agar tidak overdosis."}
+{"id": "r1257", "kelas": "Perlu dokter", "alasan": "Hamil, edukasi preeklampsia; perlu ANC rutin pantau tekanan darah dan protein urin."}
+{"id": "r0854", "kelas": "Perlu dokter", "alasan": "Riwayat alergi kontras butuh evaluasi dan pre-medikasi sebelum angiografi."}
+{"id": "r1816", "kelas": "Mandiri", "alasan": "Takut gelap umum usia 8 tahun, bisa dibantu rutinitas dan lampu tidur di rumah."}
+{"id": "r2134", "kelas": "Perlu dokter", "alasan": "Nyeri saat BAK berhari-hari, menusuk, perlu pemeriksaan ISK/uretritis/batu."}
+{"id": "r0222", "kelas": "Perlu dokter", "alasan": "Sariawan berulang dekat gigi bungsu tumbuh perlu pemeriksaan dokter gigi untuk evaluasi trauma/impaksi."}
+{"id": "r0730", "kelas": "Perlu dokter", "alasan": "Sering berair dan lengket, perlu evaluasi untuk singkirkan konjungtivitis atau blefaritis."}
+{"id": "r0412", "kelas": "Perlu dokter", "alasan": "Smegma dengan bau persisten meski dibersihkan perlu diperiksa untuk singkirkan balanitis atau infeksi."}
+{"id": "r2101", "kelas": "Mandiri", "alasan": "Efek ringan bisa dipantau; konsumsi setelah makan, dosis ≤3 gram/hari."}
+{"id": "r0075", "kelas": "Perlu dokter", "alasan": "Sudah didiagnosis, perlu konsultasi lanjutan untuk dosis dan pemantauan obat."}
+{"id": "r0951", "kelas": "Perlu dokter", "alasan": "Hipotensi lama dengan kantuk berat perlu evaluasi anemia, tiroid, atau penyebab lain."}
+{"id": "r0355", "kelas": "Perlu dokter", "alasan": "Konsultasi dokter untuk evaluasi risiko, usia ideal, dan persiapan sunat bayi."}
+{"id": "r2108", "kelas": "Mandiri", "alasan": "Keluhan ringan akibat capsaicin, atur pola makan dan pantau gejala di rumah."}
+{"id": "r0646", "kelas": "Perlu dokter", "alasan": "Batasan kalium tergantung kadar dan fungsi ginjal, perlu panduan dokter/ahli gizi."}
+{"id": "r1008", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi evaluasi risiko kardiovaskular dan angka LDL untuk keputusan statin."}
+{"id": "r0652", "kelas": "Perlu dokter", "alasan": "Nyeri memburuk, bengkak, dan mengganggu gerak setelah cedera hamstring; perlu evaluasi dokter."}
+{"id": "r0834", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif kehamilan normal, tanpa keluhan atau tanda persalinan aktif."}
+{"id": "r1122", "kelas": "Mandiri", "alasan": "Konsultasi program hamil, tanpa keluhan atau tanda bahaya medis."}
+{"id": "r2065", "kelas": "Mandiri", "alasan": "Nyeri payudara wajar akibat hormon awal kehamilan, atasi bra nyaman dan kompres."}
+{"id": "r1088", "kelas": "Perlu dokter", "alasan": "Usia 3 tahun belum mandiri makan, perlu evaluasi tumbuh kembang dengan dokter."}
+{"id": "r0417", "kelas": "Darurat", "alasan": "Kesemutan satu sisi tubuh tiba-tiba berisiko TIA/stroke; perlu IGD sekarang."}
+{"id": "r1144", "kelas": "Mandiri", "alasan": "Edukasi pencegahan, tanpa keluhan atau tanda infeksi aktif pada anak."}
+{"id": "r0379", "kelas": "Perlu dokter", "alasan": "Kram berulang pasca makan berlemak perlu evaluasi empedu atau dispepsia."}
+{"id": "r1995", "kelas": "Perlu dokter", "alasan": "Bekas hitam kasar menetap berbulan, perlu evaluasi dokter untuk terapi pigmentasi dan parut."}
+{"id": "r1029", "kelas": "Mandiri", "alasan": "Bercak sejak lahir, biru keabu-abuan, tak nyeri/bengkak, khas bercak mongol jinak."}
+{"id": "r1973", "kelas": "Mandiri", "alasan": "Pertanyaan edukasi umum, tanpa keluhan atau tanda bahaya yang memerlukan tindakan medis."}
+{"id": "r2136", "kelas": "Mandiri", "alasan": "Kering ringan tanpa kemerahan atau nyeri, bisa diatasi dengan pelembap dan hindari SLS."}
+{"id": "r0502", "kelas": "Perlu dokter", "alasan": "Insomnia berkepanjangan dengan TD naik terus perlu evaluasi dokter untuk cek hipertensi."}
+{"id": "r2043", "kelas": "Perlu dokter", "alasan": "Mimisan berulang tanpa sebab perlu evaluasi pembekuan darah dan penyebab medis lain."}
+{"id": "r0094", "kelas": "Perlu dokter", "alasan": "TBC butuh pemantauan berkala dan resep dokter, bukan sekadar info umum."}
+{"id": "r0470", "kelas": "Perlu dokter", "alasan": "Mual nyeri perut efek febuxostat; perlu evaluasi dosis, fungsi hati, atau ganti obat."}
+{"id": "r1279", "kelas": "Mandiri", "alasan": "Prediabetes tanpa gejala bahaya; bisa dicegah dengan diet, olahraga, dan pantau gula rutin di rumah."}
+{"id": "r0158", "kelas": "Perlu dokter", "alasan": "Diare persisten 2 minggu pasca operasi usus butuh evaluasi dokter cegah dehidrasi."}
+{"id": "r1160", "kelas": "Perlu dokter", "alasan": "Hamil muda dengan kram berulang perlu pemeriksaan USG untuk singkirkan kehamilan ektopik."}
+{"id": "r1585", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi tiroid, PCOS, atau obat bila diet olahraga rutin tak berhasil."}
+{"id": "r0983", "kelas": "Perlu dokter", "alasan": "Anak 10 tahun muntah berulang, perlu evaluasi dokter untuk singkirkan penyebab lain."}
+{"id": "r1332", "kelas": "Mandiri", "alasan": "Keluhan ringan, tanpa tanda bahaya, bisa dirawat mandiri dengan hidrasi, kumur garam, dan istirahat."}
+{"id": "r1613", "kelas": "Mandiri", "alasan": "Tidak ada keluhan medis; pilih waktu olahraga konsisten sesuai rutinitas dan pola makan sehat."}
+{"id": "r0819", "kelas": "Mandiri", "alasan": "Cegukan newborn umum, normal jika mau menyusu, nyaman, dan berat naik."}
+{"id": "r1658", "kelas": "Perlu dokter", "alasan": "Diare pasca antibiotik perlu konsultasi, jangan hentikan obat tanpa arahan dokter."}
+{"id": "r0183", "kelas": "Perlu dokter", "alasan": "Luka kelamin pasca hubungan tanpa pengaman perlu pemeriksaan dan tes PMS segera."}
+{"id": "r0205", "kelas": "Perlu dokter", "alasan": "Benjolan nyeri seminggu + abses gigi perlu pemeriksaan dokter gigi segera."}
+{"id": "r0464", "kelas": "Perlu dokter", "alasan": "Nyeri hingga sulit berjalan perlu pemeriksaan untuk singkirkan fraktur stress."}
+{"id": "r0021", "kelas": "Perlu dokter", "alasan": "Edema kaki pada lansia perlu evaluasi ginjal, jantung, atau penyesuaian obat segera."}
+{"id": "r0532", "kelas": "Perlu dokter", "alasan": "Perlu penilaian saraf dan fisioterapi sebelum menentukan gerakan aman sesuai stadium."}
+{"id": "r0435", "kelas": "Perlu dokter", "alasan": "Gatal, perih, mengelupas beberapa hari perlu pemeriksaan untuk pastikan jamur atau iritasi."}
+{"id": "r0910", "kelas": "Perlu dokter", "alasan": "Kambuh berulang setelah lari perlu evaluasi ulang, terapi, dan penyesuaian sepatu/latihan."}
+{"id": "r1691", "kelas": "Perlu dokter", "alasan": "Hamil muda, ragu minum obat; perlu konfirmasi manfaat-risiko langsung ke dokter/obgyn."}
+{"id": "r1304", "kelas": "Perlu dokter", "alasan": "Diabetes gestasional butuh penyesuaian pola makan, pemantauan gula, dan arahan dokter kandungan."}
+{"id": "r1678", "kelas": "Perlu dokter", "alasan": "Sakit perut berulang pasca jajanan perlu evaluasi dokter meski diare ringan."}
+{"id": "r0077", "kelas": "Perlu dokter", "alasan": "Butuh pemasangan, pembersihan berkala, dan kontrol rutin untuk cegah iritasi atau infeksi."}
+{"id": "r1293", "kelas": "Perlu dokter", "alasan": "Gejala samar mirip penyakit lain, perlu pemeriksaan TSH untuk memastikan gangguan tiroid."}
+{"id": "r1061", "kelas": "Perlu dokter", "alasan": "Sudah 5 hari, bengkak nyeri berdarah; perlu pemeriksaan dokter gigi untuk singkirkan abses."}
+{"id": "r0455", "kelas": "Perlu dokter", "alasan": "Benjolan keras sebulan, perlu pemeriksaan fisik untuk pastikan ganglion atau kista lain."}
+{"id": "r1222", "kelas": "Perlu dokter", "alasan": "Nyeri tumit berulang pasca-lari perlu pemeriksaan untuk pastikan plantar fasciitis"}
+{"id": "r1769", "kelas": "Mandiri", "alasan": "Tanya edukasi MCU rutin, tanpa keluhan atau tanda bahaya."}
+{"id": "r2126", "kelas": "Mandiri", "alasan": "Vitamin D boleh malam hari, serap optimal bila bersama lemak, konsisten, tanpa efek samping khusus."}
+{"id": "r1561", "kelas": "Perlu dokter", "alasan": "Gatal berulang, ruam merah, kulit kering perlu evaluasi eksim atau alergi."}
+{"id": "r0600", "kelas": "Perlu dokter", "alasan": "Kuku rapuh berbulan-bulan perlu cek zat besi, tiroid, atau jamur."}
+{"id": "r0421", "kelas": "Perlu dokter", "alasan": "Kaku, nyangkut, bunyi klik khas trigger finger; perlu pemeriksaan untuk konfirmasi dan terapi."}
+{"id": "r1754", "kelas": "Perlu dokter", "alasan": "Hamil 5 bulan, diare >3x, mulas, lemas: risiko dehidrasi dan kontraksi, perlu evaluasi dokter."}
+{"id": "r2125", "kelas": "Mandiri", "alasan": "Dua kali seminggu porsi wajar aman, atur gula, kurangi topping, sikat gigi."}
+{"id": "r0574", "kelas": "Perlu dokter", "alasan": "Perlu pemantauan fungsi ginjal, risiko batu ginjal, dan evaluasi dosis jangka panjang."}
+{"id": "r0530", "kelas": "Perlu dokter", "alasan": "Nyeri haid berat mengganggu aktivitas, perlu evaluasi kemungkinan endometriosis."}
+{"id": "r0771", "kelas": "Perlu dokter", "alasan": "Sering lemas gemetar, lupa obat; perlu evaluasi dosis dan rencana gula darah."}
+{"id": "r1497", "kelas": "Perlu dokter", "alasan": "Kambuh pasca rawat inap, takut makan, risiko dehidrasi hiperemesis gravidarum butuh evaluasi segera."}
+{"id": "r0448", "kelas": "Perlu dokter", "alasan": "Alergi laut dan asma; cek sumber produk & risiko kontaminasi sebelum konsumsi."}
+{"id": "r1749", "kelas": "Mandiri", "alasan": "Keluhan normal, genetik dominan, tanpa tanda penyakit atau keluhan medis."}
+{"id": "r0859", "kelas": "Perlu dokter", "alasan": "Benjolan keras membesar meski tanpa nyeri, perlu pemeriksaan dokter gigi segera."}
+{"id": "r0817", "kelas": "Perlu dokter", "alasan": "Hamil muda dengan nyeri perut bawah perlu diperiksa untuk singkirkan risiko kehamilan ektopik."}
+{"id": "r0982", "kelas": "Perlu dokter", "alasan": "Penggunaan berulang butuh konsultasi untuk pilih kontrasepsi rutin yang aman."}
+{"id": "r1830", "kelas": "Perlu dokter", "alasan": "Hamil 5 bulan dengan nyeri berulang perlu pemeriksaan USG untuk pastikan kondisi janin."}
+{"id": "r1310", "kelas": "Perlu dokter", "alasan": "Curiga GERD atau gangguan lambung; perlu evaluasi dokter bila berlanjut meski perawatan mulut rutin."}
+{"id": "r1665", "kelas": "Perlu dokter", "alasan": "Nyeri kanan bawah berulang dengan mual perlu pemeriksaan fisik dan USG segera."}
+{"id": "r0180", "kelas": "Perlu dokter", "alasan": "Mengantuk siang meski tidur cukup perlu evaluasi kualitas tidur, anemia, atau gangguan lain."}
+{"id": "r1847", "kelas": "Perlu dokter", "alasan": "Hamil 8 minggu dengan kram berulang perlu dikonsultasikan, waspadai perdarahan atau nyeri hebat."}
+{"id": "r1706", "kelas": "Perlu dokter", "alasan": "Dua tahun infertilitas dan siklus tidak teratur perlu evaluasi dokter kandungan."}
+{"id": "r1174", "kelas": "Perlu dokter", "alasan": "Kolesterol dan diabetes butuh pantauan dokter untuk atur menu, dosis, dan cek lab berkala."}
+{"id": "r0764", "kelas": "Mandiri", "alasan": "Informasi edukatif olahraga aman osteoporosis, tanpa keluhan akut atau tanda bahaya."}
+{"id": "r1776", "kelas": "Mandiri", "alasan": "Keluhan ringan, tanpa pusing atau gejala bahaya, bisa ditangani sendiri di rumah."}
+{"id": "r0213", "kelas": "Perlu dokter", "alasan": "Nyeri sendi lansia perlu evaluasi dokter sebelum aktivitas fisik dipanduan."}
+{"id": "r1841", "kelas": "Mandiri", "alasan": "Konsultasi pencegahan, tanpa keluhan atau tanda bahaya, bisa diterapkan sendiri di rumah."}
+{"id": "r0594", "kelas": "Mandiri", "alasan": "Bintitan ringan, mitos pantangan telur tak terbukti; kompres hangat dan jaga kebersihan mata."}
+{"id": "r2068", "kelas": "Perlu dokter", "alasan": "Vertigo berulang hingga sulit berdiri perlu pemeriksaan telinga/saraf."}
+{"id": "r0635", "kelas": "Perlu dokter", "alasan": "Perlu pemeriksaan langsung untuk bedakan jamur atau eksim koin sebelum terapi."}
+{"id": "r0922", "kelas": "Perlu dokter", "alasan": "Konsultasi dokter gigi untuk pilih jenis veneer sesuai kondisi gigi."}
+{"id": "r0848", "kelas": "Mandiri", "alasan": "Gesekan behel bisa diatasi dengan lilin ortodonti dan kebersihan mulut."}
+{"id": "r1594", "kelas": "Perlu dokter", "alasan": "Keputihan kuning berbau, panas, perih BAK curiga infeksi butuh pemeriksaan segera."}
+{"id": "r1048", "kelas": "Perlu dokter", "alasan": "Nyeri BAK dan hematuria perlu pemeriksaan USG/urin segera."}
+{"id": "r1944", "kelas": "Mandiri", "alasan": "Haid tidak teratur wajar di usia 15 tahun; atur tidur, gizi, olahraga, dan pantau."}
+{"id": "r2029", "kelas": "Perlu dokter", "alasan": "Kesemutan berulang disertai lemah otot perlu evaluasi saraf segera."}
+{"id": "r0018", "kelas": "Perlu dokter", "alasan": "Stroke baru, suplemen harus disetujui dokter untuk cek interaksi obat dan dosis."}
+{"id": "r0451", "kelas": "Mandiri", "alasan": "Plagiocephaly posisi, tidak ganggu otak; variasi posisi dan tummy time di rumah."}
+{"id": "r1663", "kelas": "Perlu dokter", "alasan": "Keluhan berulang perlu evaluasi dokter untuk pastikan IBS, singkirkan penyakit organik."}
+{"id": "r1100", "kelas": "Perlu dokter", "alasan": "Curiga varikokel, perlu pemeriksaan fisik dan USG skrotum untuk evaluasi kesuburan."}
+{"id": "r2009", "kelas": "Perlu dokter", "alasan": "Keluhan berulang tiap minum perlu evaluasi dispepsia/gastritis, meski tanpa tanda bahaya."}
+{"id": "r1913", "kelas": "Mandiri", "alasan": "Tanya edukasi, tanpa keluhan aktif atau tanda bahaya saat ini."}
+{"id": "r1110", "kelas": "Perlu dokter", "alasan": "Lubang besar, berdarah, dan malas makan butuh penanganan dokter gigi segera."}
+{"id": "r0941", "kelas": "Perlu dokter", "alasan": "Perlu konfirmasi diagnosis, dosis, dan evaluasi pasangan agar tidak resisten atau tertular ulang."}
+{"id": "r1897", "kelas": "Mandiri", "alasan": "Edukasi pola makan sehat, tanpa keluhan akut atau tanda bahaya jantung."}
+{"id": "r1584", "kelas": "Perlu dokter", "alasan": "Kesemutan sering kambuh perlu cari penyebab, bukan sekadar suplemen."}
+{"id": "r1397", "kelas": "Perlu dokter", "alasan": "Gatal mengganggu tidur, ketombe parah, tak membaik setelah ganti sampo; perlu pemeriksaan dokter."}
+{"id": "r0881", "kelas": "Mandiri", "alasan": "Konsultasi edukatif gaya hidup, tanpa keluhan atau tanda bahaya, bisa diterapkan sendiri di rumah."}
+{"id": "r1166", "kelas": "Perlu dokter", "alasan": "Gatal hampir sebulan plus hiperpigmentasi perlu evaluasi dokter untuk atasi risiko scar permanen."}
+{"id": "r0573", "kelas": "Perlu dokter", "alasan": "Konsultasi THT untuk evaluasi sinusitis dan rencana operasi gabungan."}
+{"id": "r1638", "kelas": "Mandiri", "alasan": "Edukasi gaya hidup, tanpa keluhan akut atau tanda bahaya."}
+{"id": "r2014", "kelas": "Perlu dokter", "alasan": "Ada cairan/minyak dan gatal, kemungkinan otitis eksterna perlu diperiksa dokter."}
+{"id": "r1780", "kelas": "Perlu dokter", "alasan": "BAB berdarah berulang pada wasir perlu diperiksa dokter untuk evaluasi lanjutan."}
+{"id": "r1922", "kelas": "Mandiri", "alasan": "Keluhan lelah ringan, tanpa gejala bahaya; bisa terapkan pola hidup sehat di rumah."}
+{"id": "r0998", "kelas": "Perlu dokter", "alasan": "Ada melena dan darah merah, perlu evaluasi dokter segera untuk cek sumber perdarahan."}
+{"id": "r1579", "kelas": "Perlu dokter", "alasan": "Usia 60, keluar tiba-tiba perlu evaluasi prostat, ISK, dan saraf segera."}
+{"id": "r0673", "kelas": "Mandiri", "alasan": "Konsultasi suplemen kalsium pencegahan, tanpa keluhan atau tanda bahaya."}
+{"id": "r0707", "kelas": "Perlu dokter", "alasan": "Gejala kambuh pasca operasi butuh evaluasi dokter kandungan untuk terapi hormonal lanjutan."}
+{"id": "r0621", "kelas": "Perlu dokter", "alasan": "Haid tak teratur 4 bulan pasca operasi perlu evaluasi dokter spesialis kandungan."}
+{"id": "r1728", "kelas": "Mandiri", "alasan": "Bengkak hilang setelah jalan, tanpa nyeri atau kemerahan; cegah dengan gerak kaki berkala."}
+{"id": "r0977", "kelas": "Perlu dokter", "alasan": "Kulit sensitif butuh pemeriksaan dokter kulit sebelum laser untuk cegah iritasi dan hiperpigmentasi."}
+{"id": "r2121", "kelas": "Mandiri", "alasan": "Insomnia ringan akibat kebiasaan gadget, tanpa tanda bahaya, bisa ditangani dengan higiene tidur di rumah."}
+{"id": "r1533", "kelas": "Perlu dokter", "alasan": "Skoliosis ringan perlu pemantauan dokter dan fisioterapi terarah agar tidak memburuk."}
+{"id": "r0638", "kelas": "Mandiri", "alasan": "Edukasi penggunaan sunscreen, tanpa keluhan atau tanda bahaya kulit."}
+{"id": "r0330", "kelas": "Perlu dokter", "alasan": "Vertigo menetap meski obat migrain, perlu evaluasi migrain vestibular dan penyesuaian terapi."}
+{"id": "r0654", "kelas": "Mandiri", "alasan": "Pegal dan sulit tidur normal; bantal hamil efektif menopang posisi miring kiri."}
+{"id": "r1379", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi ortodontis untuk evaluasi pertumbuhan rahang dan gigitan anak."}
+{"id": "r0677", "kelas": "Perlu dokter", "alasan": "Nyeri berulang pascamakan berlemak/pedas perlu evaluasi gastritis, dispepsia, atau pankreas."}
+{"id": "r0561", "kelas": "Perlu dokter", "alasan": "Gatal, berair, bengkak satu mata perlu diperiksa dokter untuk bedakan alergi atau infeksi."}
+{"id": "r1596", "kelas": "Perlu dokter", "alasan": "Belum pernah cek lengkap; perlu konsultasi dokter untuk skrining sesuai usia dan riwayat."}
+{"id": "r0454", "kelas": "Perlu dokter", "alasan": "Belikat menonjol 3 bulan disertai pegal, perlu pemeriksaan postur/skoliosis."}
+{"id": "r1945", "kelas": "Perlu dokter", "alasan": "Pendengaran turun mendadak butuh pemeriksaan THT segera, meski tanpa nyeri, untuk atasi kemungkinan saraf atau sumbatan."}
+{"id": "r0024", "kelas": "Perlu dokter", "alasan": "Lansia diabetes, BAB 4 hari; perlu evaluasi neuropati dan obat, bukan darurat."}
+{"id": "r1634", "kelas": "Perlu dokter", "alasan": "Usia 55, inkontinensia perlu evaluasi dokter sebelum latihan mandiri."}
+{"id": "r0096", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif, jawaban jelas, tanpa keluhan akut atau tanda bahaya."}
+{"id": "r0512", "kelas": "Perlu dokter", "alasan": "Hirsutisme plus haid tidak teratur curiga PCOS, perlu pemeriksaan hormon."}
+{"id": "r1753", "kelas": "Perlu dokter", "alasan": "Edema betis pada hipertensi bisa tanda gagal jantung/ginjal atau efek obat, perlu pemeriksaan segera."}
+{"id": "r0023", "kelas": "Perlu dokter", "alasan": "Kesemutan dan lupa pada usia 60 perlu pemeriksaan darah B12, diabetes, tiroid."}
+{"id": "r1107", "kelas": "Perlu dokter", "alasan": "Kandungan kamper/eukaliptus berisiko jika sering dihirup; konsultasi dosis aman dengan dokter kandungan."}
+{"id": "r1686", "kelas": "Perlu dokter", "alasan": "Pasca melahirkan, nyeri dan darah perlu diperiksa dokter sebelum pakai salep."}
+{"id": "r1148", "kelas": "Perlu dokter", "alasan": "Riwayat hipotensi plus obat lain berisiko interaksi; perlu tinjau daftar obat ke dokter."}
+{"id": "r2045", "kelas": "Perlu dokter", "alasan": "Kaku pagi >minggu pada sendi jari curiga artritis, perlu pemeriksaan dan terapi segera."}
+{"id": "r1884", "kelas": "Mandiri", "alasan": "Anak tetap aktif, ceria, tak lemas; penurunan nafsu makan masih wajar usia 4 tahun."}
+{"id": "r0776", "kelas": "Mandiri", "alasan": "Sariawan trauma ringan, bisa dirawat kumur air garam, gel apotek, hindari iritasi."}
+{"id": "r0001", "kelas": "Perlu dokter", "alasan": "Sudah ada nanah, nyeri saat jalan, risiko infeksi makin parah butuh pemeriksaan dokter."}
+{"id": "r0474", "kelas": "Perlu dokter", "alasan": "Lemas, BB turun, BAB cair pasca operasi usus butuh evaluasi malabsorbsi segera."}
+{"id": "r0443", "kelas": "Mandiri", "alasan": "Sunburn ringan tanpa lepuh, bisa dirawat dengan aloe vera dan pelembap di rumah."}
+{"id": "r0921", "kelas": "Perlu dokter", "alasan": "Keluhan ereksi perlu evaluasi dokter untuk singkirkan penyebab organik selain stres."}
+{"id": "r1491", "kelas": "Perlu dokter", "alasan": "Kantuk berlebihan dengan hipotensi perlu evaluasi anemia, gula, atau gangguan tidur."}
+{"id": "r1341", "kelas": "Mandiri", "alasan": "Edukasi diet purin, tanpa gejala serangan akut atau tanda bahaya."}
+{"id": "r0275", "kelas": "Mandiri", "alasan": "Sudah terdiagnosis, jalani fisioterapi, nyeri kambuh wajar; lanjut latihan dan kompres sesuai anjuran."}
+{"id": "r1892", "kelas": "Mandiri", "alasan": "Demam 38,5°C pasca DPT normal; kompres, ASI cukup, paracetamol dosis sesuai anjuran."}
+{"id": "r2018", "kelas": "Perlu dokter", "alasan": "Jerawat nyeri berulang dengan bekas perlu evaluasi dokter kulit untuk terapi tepat."}
+{"id": "r1760", "kelas": "Mandiri", "alasan": "Kembung ringan menjelang haid sesuai PMS, pantau gejala bahaya."}
+{"id": "r1177", "kelas": "Perlu dokter", "alasan": "Efek hormonal wajar, tapi perlu konsultasi untuk evaluasi alternatif KB dan faktor lain."}
+{"id": "r0463", "kelas": "Mandiri", "alasan": "Snapping hip tanpa nyeri, bengkak, atau keterbatasan gerak; rawat sendiri dengan peregangan dan pantau."}
+{"id": "r0306", "kelas": "Perlu dokter", "alasan": "ASI turun, lelah, sembelit perlu cek nutrisi dan zat besi."}
+{"id": "r0409", "kelas": "Perlu dokter", "alasan": "Sisik mirip ular, gatal, tak membaik dengan pelembap, perlu evaluasi iktiosis/eksim/psoriasis."}
+{"id": "r1677", "kelas": "Perlu dokter", "alasan": "Sesak berulang dengan nyeri dada perlu pemeriksaan paru dan jantung segera."}
+{"id": "r1300", "kelas": "Perlu dokter", "alasan": "Nyeri saat berjalan perlu diperiksa untuk atasi gesekan dan hindari iritasi."}
+{"id": "r0408", "kelas": "Perlu dokter", "alasan": "Nyeri kaku lutut pinggul lansia perlu evaluasi dokter sebelum suplemen, cek interaksi dan fungsi ginjal."}
+{"id": "r0410", "kelas": "Mandiri", "alasan": "Informasi vaksin aman, efek ringan; konsultasi jika ada alergi berat."}
+{"id": "r2040", "kelas": "Perlu dokter", "alasan": "Hamil 5 bulan, nyeri perut bawah mengganggu gerak; perlu evaluasi dokter untuk singkirkan penyebab lain."}
+{"id": "r1070", "kelas": "Perlu dokter", "alasan": "Perlu konfirmasi ukuran, lokasi, jenis batu, dan larangan cairan dari dokter."}
+{"id": "r1597", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif normal, tanpa keluhan atau tanda bahaya kehamilan."}
+{"id": "r0740", "kelas": "Mandiri", "alasan": "Konsultasi gaya hidup, tanpa keluhan akut atau tanda bahaya medis."}
+{"id": "r0939", "kelas": "Perlu dokter", "alasan": "Benjolan gatal di kelamin perlu pemeriksaan dokter untuk konfirmasi HPV dan pengobatan."}
+{"id": "r1784", "kelas": "Perlu dokter", "alasan": "Edema sore pada lansia perlu evaluasi jantung, ginjal, vena, dan obat."}
+{"id": "r1475", "kelas": "Mandiri", "alasan": "Bening, tak berbau, tak gatal/nyeri: pelumas normal pasca hubungan, pantau saja di rumah."}
+{"id": "r2118", "kelas": "Mandiri", "alasan": "Kafein teh berlebih memicu palpitasi dan insomnia; kurangi hingga 2–3 gelas, hindari malam."}
+{"id": "r0737", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi perkembangan sosial anak oleh dokter atau psikolog anak."}
+{"id": "r1511", "kelas": "Mandiri", "alasan": "Edukasi gizi enamel, tanpa keluhan atau tanda penyakit aktif."}
+{"id": "r1722", "kelas": "Mandiri", "alasan": "Keputihan bening tanpa bau, gatal, atau nyeri normal menjelang pubertas; cukup pantau dan jaga kebersihan."}
+{"id": "r0069", "kelas": "Perlu dokter", "alasan": "Berat sudah 2 kg, tapi perlu dokter pastikan stabil klinis sebelum BCG."}
+{"id": "r0003", "kelas": "Mandiri", "alasan": "Informasi edukasi HSG, tanpa keluhan atau tanda bahaya saat ini."}
+{"id": "r0496", "kelas": "Perlu dokter", "alasan": "Sembelit persisten dengan nyeri dan penuh, tak membaik meski air dan buah sudah dicoba."}
+{"id": "r1221", "kelas": "Perlu dokter", "alasan": "Diabetes gestasional butuh penilaian dokter sebelum puasa, risiko hipoglikemia/hiperglikemia janin."}
+{"id": "r0511", "kelas": "Perlu dokter", "alasan": "Biduran berulang perlu diperiksa pemicunya, meski hilang sendiri dan tak darurat."}
+{"id": "r0220", "kelas": "Mandiri", "alasan": "Kram betis ringan tanpa tanda bahaya, bisa dicegah dengan peregangan dan hidrasi di rumah."}
+{"id": "r0196", "kelas": "Perlu dokter", "alasan": "Sesak saat berbaring trimester III perlu evaluasi dokter, meski tidur miring kiri dianjurkan."}
+{"id": "r0244", "kelas": "Perlu dokter", "alasan": "Sakit kepala dan gangguan konsentrasi perlu evaluasi dokter untuk singkirkan penyebab medis."}
+{"id": "r0719", "kelas": "Perlu dokter", "alasan": "Keluhan panas dan tak nyaman perlu cek ukuran, sirkulasi, dan kontraindikasi langsung."}
+{"id": "r0935", "kelas": "Perlu dokter", "alasan": "Kesemutan bahu kiri bisa saraf terjepit leher, perlu pemeriksaan untuk menyingkirkan radiculopathy."}
+{"id": "r0491", "kelas": "Mandiri", "alasan": "Demam ringan pasca imunisasi wajar, hilang 1–3 hari, pantau suhu dan cairan di rumah."}
+{"id": "r1464", "kelas": "Perlu dokter", "alasan": "Hamil muda dengan hipotensi dan pusing lemas perlu pemantauan dokter, waspadai tanda bahaya."}
+{"id": "r1000", "kelas": "Mandiri", "alasan": "Hanya bertanya edukasi, tanpa keluhan atau tanda bahaya saat ini."}
+{"id": "r1646", "kelas": "Perlu dokter", "alasan": "Nikotin ganggu tidur; perlu konsultasi berhenti merokok dan evaluasi insomnia."}
+{"id": "r1787", "kelas": "Mandiri", "alasan": "Kram otot ringan tanpa tanda bahaya, bisa diatasi dengan peregangan, istirahat, dan hidrasi elektrolit."}
+{"id": "r1071", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi dokter untuk penanganan menyusui, operasi, dan skrining kelainan terkait."}
+{"id": "r1097", "kelas": "Perlu dokter", "alasan": "Keluhan berlanjut meski sudah diminum setelah makan; perlu dokter cek dosis atau ganti obat."}
+{"id": "r0131", "kelas": "Perlu dokter", "alasan": "Perlu kontrol pasca operasi sesuai jadwal untuk pantau luka, tekanan mata, dan penglihatan."}
+{"id": "r1502", "kelas": "Perlu dokter", "alasan": "Perubahan warna perlu diperiksa untuk menyingkirkan infeksi atau darah."}
+{"id": "r1269", "kelas": "Mandiri", "alasan": "Kapalan akibat gesekan berulang; pakai sarung tangan dan pelembap di rumah."}
+{"id": "r1032", "kelas": "Mandiri", "alasan": "Gangguan tidur ringan akibat gadget, bisa diatasi dengan rutinitas dan pembatasan layar di rumah."}
+{"id": "r0806", "kelas": "Mandiri", "alasan": "Tanpa mual di trimester pertama masih normal, bukan tanda hormon rendah atau janin bermasalah."}
+{"id": "r1621", "kelas": "Perlu dokter", "alasan": "Deg-degan, insomnia, dan nyeri lambung perlu evaluasi dokter meski tak darurat."}
+{"id": "r1235", "kelas": "Perlu dokter", "alasan": "Curiga neuropati diabetik; perlu pemeriksaan gula darah dan evaluasi saraf segera."}
+{"id": "r1684", "kelas": "Perlu dokter", "alasan": "Dehidrasi berulang, tak bisa bekerja, curiga hiperemesis gravidarum butuh penanganan dokter segera."}
+{"id": "r1930", "kelas": "Mandiri", "alasan": "Rewel malam umum usia 2 bulan, tak ada tanda bahaya, bisa dirawat di rumah."}
+{"id": "r1986", "kelas": "Perlu dokter", "alasan": "Gusi berdarah berulang, bengkak, ngilu tanda gingivitis perlu pemeriksaan dokter gigi."}
+{"id": "r0111", "kelas": "Perlu dokter", "alasan": "Diare 2 hari, 5x cair seperti air, mules, obat tak membaik; perlu evaluasi dehidrasi."}
+{"id": "r1777", "kelas": "Perlu dokter", "alasan": "Riwayat maag + sering flu perlu dokter pilih obat aman, hindari NSAID."}
+{"id": "r1899", "kelas": "Perlu dokter", "alasan": "Paparan asap rokok berisiko asma, infeksi napas, dan gangguan paru; konsultasi untuk pemantauan anak."}
+{"id": "r1818", "kelas": "Mandiri", "alasan": "Jerawat remaja akibat hormon, nyeri ringan, bisa dirawat dengan kebersihan dan hindari memencet."}
+{"id": "r1139", "kelas": "Mandiri", "alasan": "Tanpa keluhan umumnya normal; pantau gerak janin dan rutin kontrol USG."}
+{"id": "r1256", "kelas": "Mandiri", "alasan": "Informasi edukasi umum, tanpa keluhan akut atau tanda bahaya saat ini."}
+{"id": "r1574", "kelas": "Mandiri", "alasan": "Informasi kontrasepsi umum, tanpa keluhan atau kondisi medis mendesak."}
+{"id": "r0570", "kelas": "Perlu dokter", "alasan": "Benjolan membesar cepat di bawah lidah anak, perlu pemeriksaan dokter segera."}
+{"id": "r2088", "kelas": "Mandiri", "alasan": "Konsultasi edukatif MPASI, tanpa keluhan atau tanda bahaya pada bayi."}
+{"id": "r1758", "kelas": "Perlu dokter", "alasan": "Hamil 6 bulan, nyeri berulang; obat aman harus ditentukan dokter, hindari swamedikasi."}
+{"id": "r1630", "kelas": "Perlu dokter", "alasan": "Haus terus, mulut kering, urine sedikit perlu evaluasi gula darah."}
+{"id": "r0507", "kelas": "Darurat", "alasan": "Ada pikiran bunuh diri berulang, butuh pertolongan jiwa segera meski membaik saat haid."}
+{"id": "r0893", "kelas": "Perlu dokter", "alasan": "Haid deras, gumpalan besar, lemas berbulan-bulan; risiko anemia, perlu pemeriksaan segera."}
+{"id": "r0884", "kelas": "Perlu dokter", "alasan": "Lelah persisten perlu cek lab dulu sebelum suplemen, terutama B12, zat besi, dan tiroid."}
+{"id": "r1807", "kelas": "Mandiri", "alasan": "Miliaria ringan berulang, bisa diatasi dengan pakaian katun dan kulit kering."}
+{"id": "r0540", "kelas": "Perlu dokter", "alasan": "Trimester 2 relatif aman, tapi perlu koordinasi dokter kandungan dan gigi untuk anestesi serta obat."}
+{"id": "r1498", "kelas": "Perlu dokter", "alasan": "Wasir kambuh dengan nyeri dan darah berulang perlu diperiksa dokter."}
+{"id": "r0212", "kelas": "Perlu dokter", "alasan": "Kantuk pusing mengganggu kerja; perlu cek kandungan obat & alternatif aman."}
+{"id": "r1983", "kelas": "Perlu dokter", "alasan": "Berair terus mengganggu aktivitas, perlu pemeriksaan drainase air mata."}
+{"id": "r1479", "kelas": "Perlu dokter", "alasan": "Hiperemesis berat, risiko dehidrasi dan kurang asupan perlu evaluasi dokter segera."}
+{"id": "r1539", "kelas": "Mandiri", "alasan": "Konsultasi pencegahan, tanpa keluhan akut; terapkan gaya hidup sehat dan cek rutin."}
+{"id": "r0176", "kelas": "Perlu dokter", "alasan": "Kantuk berlebih bisa tanda anemia; perlu cek Hb dan evaluasi diANC."}
+{"id": "r0097", "kelas": "Mandiri", "alasan": "Gunakan kondom 7 hari jika suntik di luar haid pertama; pantau jadwal rutin tiap 4 minggu."}
+{"id": "r2120", "kelas": "Mandiri", "alasan": "Picky eater umum usia 5 tahun, tumbuh baik, atur jadwal makan dan camilan."}
+{"id": "r2123", "kelas": "Perlu dokter", "alasan": "Perih dada berulang saat tidur perlu evaluasi dokter, singkirkan penyebab jantung."}
+{"id": "r1361", "kelas": "Perlu dokter", "alasan": "Tinnitus menetap mengganggu tidur perlu pemeriksaan telinga dan pendengaran."}
+{"id": "r0897", "kelas": "Perlu dokter", "alasan": "Nyeri dada perlu evaluasi lanjutan; angiografi terjadwal, konsultasi risiko dan persiapan ke dokter."}
+{"id": "r0549", "kelas": "Perlu dokter", "alasan": "Cemas, lesu, sakit kepala berulang perlu evaluasi dokter untuk singkirkan gangguan lain."}
+{"id": "r0052", "kelas": "Perlu dokter", "alasan": "Hernia makin nyeri saat batuk/angkat berat; perlu jadwal operasi segera, bukan IGD."}
+{"id": "r1705", "kelas": "Perlu dokter", "alasan": "Gatal bersisik tak membaik meski pelembap, perlu evaluasi eksim atau atopik."}
+{"id": "r0336", "kelas": "Mandiri", "alasan": "Informasi vaksin sudah jelas, tidak ada keluhan atau tanda bahaya."}
+{"id": "r1556", "kelas": "Mandiri", "alasan": "Kering ringan akibat AC, sudah ada saran perawatan rumahan tanpa tanda infeksi."}
+{"id": "r1084", "kelas": "Perlu dokter", "alasan": "Sering satu sisi menjalar leher, perlu evaluasi dokter untuk singkirkan gangguan saraf."}
+{"id": "r0230", "kelas": "Mandiri", "alasan": "Konsultasi suplemen tanpa keluhan, cukup cek BPOM, sumber alami, dosis 4–12 mg."}
+{"id": "r0263", "kelas": "Mandiri", "alasan": "Ketombe ringan akibat residu styling; cuci bersih, kurangi produk, pakai sampo anti-ketombe."}
+{"id": "r0634", "kelas": "Perlu dokter", "alasan": "Strabismus usia 5 tahun butuh pemeriksaan spesialis mata untuk terapi sesuai penyebab."}
+{"id": "r1443", "kelas": "Perlu dokter", "alasan": "Kenaikan berat persisten perlu evaluasi TSH, FT4, dan faktor hormonal lain."}
+{"id": "r1094", "kelas": "Mandiri", "alasan": "Kurang tidur ringan, power nap 10–30 menit aman, atur jadwal dan durasi."}
+{"id": "r2086", "kelas": "Perlu dokter", "alasan": "Riwayat rawat inap, sulit makan minum, hamil minggu ke-7; butuh penanganan medis segera."}
+{"id": "r0704", "kelas": "Perlu dokter", "alasan": "Nyeri saat berhubungan perlu evaluasi dokter untuk cari penyebab fisik atau hormonal."}
+{"id": "r2039", "kelas": "Perlu dokter", "alasan": "Kambuh di lokasi baru perlu pemeriksaan ulang dan terapi HPV sesuai kondisi."}
+{"id": "r1489", "kelas": "Perlu dokter", "alasan": "Keluhan tidur kronis pada perokok perlu evaluasi apnea atau gangguan lain."}
+{"id": "r1890", "kelas": "Perlu dokter", "alasan": "Infertilitas 5 tahun perlu evaluasi spermiogram dan konsultasi dokter."}
+{"id": "r0047", "kelas": "Perlu dokter", "alasan": "Perlu kontrol berkala untuk pembersihan, evaluasi posisi, dan deteksi iritasi atau infeksi."}
+{"id": "r0178", "kelas": "Perlu dokter", "alasan": "Eritrosit rendah perlu evaluasi Hb, hematokrit, dan penyebab lewat konsultasi dokter."}
+{"id": "r1022", "kelas": "Perlu dokter", "alasan": "Baru didiagnosis gout, perlu konsultasi diet dan terapi sesuai kadar asam urat."}
+{"id": "r0717", "kelas": "Perlu dokter", "alasan": "Benjolan dan nyeri anus perlu pemeriksaan langsung untuk pastikan wasir atau abses."}
+{"id": "r0810", "kelas": "Perlu dokter", "alasan": "Nyeri baru setelah 3 tahun perlu diperiksa posisi implan atau iritasi."}
+{"id": "r1226", "kelas": "Perlu dokter", "alasan": "Jeda napas saat tidur butuh evaluasi THT dan rencana operasi segera."}
+{"id": "r1313", "kelas": "Perlu dokter", "alasan": "Keluhan menetap hampir setahun; perlu evaluasi jenis KB dan alternatif penanganan."}
+{"id": "r1242", "kelas": "Mandiri", "alasan": "Olahraga malam aman, cukup hindari intensitas tinggi 1-2 jam sebelum tidur."}
+{"id": "r0447", "kelas": "Perlu dokter", "alasan": "Luka diabetes sebulan tak sembuh, makin nyeri, risiko infeksi butuh pemeriksaan segera."}
+{"id": "r1854", "kelas": "Perlu dokter", "alasan": "Penurunan pendengaran pasca-infeksi perlu pemeriksaan THT untuk evaluasi gendang telinga."}
+{"id": "r0716", "kelas": "Perlu dokter", "alasan": "Nyeri dada menjalar ke lengan saat aktivitas, curiga angina; segera konsultasi dokter jantung."}
+{"id": "r0208", "kelas": "Perlu dokter", "alasan": "Konsultasi dokter untuk cek kadar B12 dan atur suplemen aman kehamilan."}
+{"id": "r0082", "kelas": "Perlu dokter", "alasan": "Bengkak berulang pasca penerbangan panjang perlu evaluasi USG untuk singkirkan DVT."}
+{"id": "r0199", "kelas": "Perlu dokter", "alasan": "HbA1c 6,7% masuk diabetes; perlu konfirmasi ulang dan penanganan dokter segera."}
+{"id": "r1288", "kelas": "Perlu dokter", "alasan": "Gatal anus malam, nafsu turun, rewel: perlu pemeriksaan tinja dokter."}
+{"id": "r1356", "kelas": "Mandiri", "alasan": "Lupa satu kali tak gagalkan terapi; minum saat ingat, jangan gandakan, pasang alarm."}
+{"id": "r0533", "kelas": "Perlu dokter", "alasan": "Crown dianjurkan cegah retak; konsultasi dokter gigi tentukan kebutuhan sesuai letak gigi."}
+{"id": "r0923", "kelas": "Perlu dokter", "alasan": "Gatal perih, sisik tebal, tak membaik setelah ganti sampo; perlu evaluasi dermatitis seboroik."}
+{"id": "r1187", "kelas": "Perlu dokter", "alasan": "Bercak darah + mulas usia 6 minggu perlu evaluasi USG singkirkan ancaman keguguran."}
+{"id": "r0595", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif persalinan normal, tanpa keluhan atau tanda bahaya saat ini."}
+{"id": "r2005", "kelas": "Perlu dokter", "alasan": "Demam pasca-perjalanan dengan nyeri otot dan lemas perlu evaluasi dini untuk DBD, tifus, atau malaria."}
+{"id": "r0515", "kelas": "Perlu dokter", "alasan": "Minus naik 2 dioptri dalam setahun pada usia 25 perlu pemeriksaan mata."}
+{"id": "r0736", "kelas": "Perlu dokter", "alasan": "Nyeri berulang meski pemeriksaan awal normal, perlu evaluasi lanjutan terencana."}
+{"id": "r0648", "kelas": "Perlu dokter", "alasan": "Benjolan tak nyeri kemungkinan chalazion; perlu dokter mata jika tak mengecil berminggu-minggu."}
+{"id": "r0751", "kelas": "Perlu dokter", "alasan": "Fotofobia pada campak risiko keratitis, perlu pemeriksaan mata segera."}
+{"id": "r1746", "kelas": "Perlu dokter", "alasan": "Sensasi berat berulang perlu pemeriksaan untuk singkirkan varikokel atau hernia."}
+{"id": "r0994", "kelas": "Mandiri", "alasan": "Edukasi pemicu migrain, tanpa gejala akut atau tanda bahaya."}
+{"id": "r0692", "kelas": "Mandiri", "alasan": "Gejala putus nikotin umum, tanpa tanda bahaya, bisa ditangani mandiri dengan strategi sehat."}
+{"id": "r0371", "kelas": "Perlu dokter", "alasan": "Hernia inguinalis reducible, nyeri saat angkat berat; perlu dokter bedah evaluasi jadwal operasi."}
+{"id": "r2130", "kelas": "Perlu dokter", "alasan": "Sulit tidur, uring-uringan, dan lelah mental menetap perlu evaluasi dokter."}
+{"id": "r0262", "kelas": "Perlu dokter", "alasan": "Perlu konfirmasi usia kehamilan dan kondisi ibu sebelum lanjut yoga/gym ball."}
+{"id": "r0147", "kelas": "Mandiri", "alasan": "Informasi edukatif pemulihan persalinan, tanpa keluhan bahaya atau tanda komplikasi."}
+{"id": "r0705", "kelas": "Perlu dokter", "alasan": "Perlu pemeriksaan ortodonti untuk menilai tingkat protrusi dan rencana behel."}
+{"id": "r2145", "kelas": "Perlu dokter", "alasan": "Pusing ortostatik berulang beberapa minggu perlu pemeriksaan TD, Hb, gula, dan obat."}
+{"id": "r1615", "kelas": "Perlu dokter", "alasan": "Perlu pemeriksaan dan rontgen dokter gigi untuk menilai posisi serta indikasi pencabutan."}
+{"id": "r0802", "kelas": "Mandiri", "alasan": "Keluhan ringan akibat kebiasaan kerja; perbaiki postur, hidrasi, pencahayaan, dan istirahat berkala."}
+{"id": "r1277", "kelas": "Perlu dokter", "alasan": "Hentikan krim, cuci wajah, perlu tes merkuri darah/urin dan fungsi ginjal segera."}
+{"id": "r1454", "kelas": "Perlu dokter", "alasan": "Jeda napas saat tidur curiga sleep apnea, perlu pemeriksaan dokter segera."}
+{"id": "r0251", "kelas": "Perlu dokter", "alasan": "Gejala mati rasa, kebas, lepuh, atau nyeri tajam butuh pemeriksaan dokter segera."}
+{"id": "r1447", "kelas": "Mandiri", "alasan": "Jerawat ringan akibat kurang tidur, bisa dirawat sendiri dengan perbaikan pola tidur dan perawatan kulit."}
+{"id": "r1823", "kelas": "Mandiri", "alasan": "Konsultasi edukatif, tanpa gejala sesak aktif; ikuti saran olahraga aman dan bawa inhaler."}
+{"id": "r0473", "kelas": "Mandiri", "alasan": "Sunburn ringan tanpa lepuh, bisa kompres dingin dan oleskan pelembap di rumah."}
+{"id": "r0144", "kelas": "Mandiri", "alasan": "Kantuk umum akibat hormon dan tidur buruk; atur jadwal, hindari kafein, pantau gejala."}
+{"id": "r0397", "kelas": "Perlu dokter", "alasan": "Berat testis tiba-tiba tanpa nyeri perlu pemeriksaan untuk singkirkan varikokel, hidrokel, atau hernia."}
+{"id": "r0916", "kelas": "Mandiri", "alasan": "Konseling pencegahan asma olahraga, tanpa gejala sesak aktif saat ini."}
+{"id": "r2144", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi tiroid, hormon, atau kecemasan jika iritabilitas menetap dan mengganggu aktivitas."}
+{"id": "r0444", "kelas": "Perlu dokter", "alasan": "Hiperkalemia pada gagal ginjal berisiko aritmia; perlu cek EKG dan kalium segera."}
+{"id": "r0880", "kelas": "Perlu dokter", "alasan": "Perlu konsultasi dokter/spesialis untuk rencana terapi kognitif sesuai stadium dan obat."}
+{"id": "r1842", "kelas": "Perlu dokter", "alasan": "Perlu evaluasi derajat lengkung dan rencana latihan sesuai kondisi."}
+{"id": "r2094", "kelas": "Perlu dokter", "alasan": "Palpitasi berulang dan insomnia perlu evaluasi, meski umumnya ringan."}
+{"id": "r1268", "kelas": "Perlu dokter", "alasan": "Murung dan menarik diri >2 minggu perlu konsultasi psikolog dalam waktu dekat."}
+{"id": "r0800", "kelas": "Perlu dokter", "alasan": "PMS saat hamil berisiko ke janin; butuh dokter untuk jenis terapi aman."}
+{"id": "r2153", "kelas": "Perlu dokter", "alasan": "Luka >1 minggu tak kering, perlu cek infeksi, diabetes, atau gangguan penyembuhan."}
+{"id": "r1142", "kelas": "Perlu dokter", "alasan": "Penurunan berat drastis tanpa sebab pada lansia perlu evaluasi dokter segera."}
+{"id": "r1389", "kelas": "Perlu dokter", "alasan": "Nyeri berulang pasca bersepeda perlu evaluasi singkirkan varikokel atau hernia inguinalis."}
+{"id": "r0331", "kelas": "Perlu dokter", "alasan": "Sesak saat aktivitas pada perokok aktif perlu pemeriksaan fungsi paru segera."}
+{"id": "r1339", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif, tidak ada keluhan atau tanda bahaya; informasi normal dan dapat dipantau sendiri."}
+{"id": "r1821", "kelas": "Perlu dokter", "alasan": "Perlu pemeriksaan langsung bedakan panu, pitiriasis alba, atau vitiligo sebelum terapi."}
+{"id": "r0370", "kelas": "Perlu dokter", "alasan": "Sariawan >2 minggu, makin banyak, tak membaik dengan obat bebas, perlu pemeriksaan langsung."}
+{"id": "r0233", "kelas": "Perlu dokter", "alasan": "TRT butuh pemantauan kadar hormon, efek samping, dan penyesuaian dosis berkala."}
+{"id": "r2023", "kelas": "Perlu dokter", "alasan": "Dexamethasone berulang pada lansia butuh evaluasi dosis, gula, tulang, dan alternatif terapi."}
+{"id": "r0550", "kelas": "Mandiri", "alasan": "Demam panggung umum, tanpa tanda bahaya; bisa latihan dan pantau mandiri di rumah."}
+{"id": "r2104", "kelas": "Perlu dokter", "alasan": "Siklus <21 hari berulang, perlu evaluasi hormon, tiroid, atau kontrasepsi."}
+{"id": "r0366", "kelas": "Mandiri", "alasan": "Pertanyaan edukatif umum, tanpa keluhan atau gejala akut yang perlu tindakan medis."}
+{"id": "r0727", "kelas": "Perlu dokter", "alasan": "Tantrum sering di sekolah saja perlu evaluasi tumbuh kembang dan konsultasi guru."}
+{"id": "r0628", "kelas": "Perlu dokter", "alasan": "Kutil kelamin butuh pemeriksaan dokter; obat bebas berisiko iritasi area sensitif."}
+{"id": "r1520", "kelas": "Perlu dokter", "alasan": "Nyeri pinggang baru pasca AINS pada riwayat ginjal perlu evaluasi fungsi ginjal segera."}

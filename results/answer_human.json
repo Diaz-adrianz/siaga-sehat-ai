@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "n": 1,
+      "record_id": "r1826",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 2,
+      "record_id": "r0118",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 3,
+      "record_id": "r0080",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 4,
+      "record_id": "r1582",
+      "llm_judge_grounded": false,
+      "klaim_ditandai_judge": [
+        "Keluhan tidak menunjukkan keadaan darurat dan urgensinya tidak mendesak."
+      ],
+      "manusia": "didukung"
+    },
+    {
+      "n": 5,
+      "record_id": "r1967",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 6,
+      "record_id": "r1810",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 7,
+      "record_id": "r0986",
+      "llm_judge_grounded": false,
+      "klaim_ditandai_judge": [
+        "Pemicu bisa berbeda pada tiap anak."
+      ],
+      "manusia": "tidak didukung"
+    },
+    {
+      "n": 8,
+      "record_id": "r0715",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    },
+    {
+      "n": 9,
+      "record_id": "r1609",
+      "llm_judge_grounded": false,
+      "klaim_ditandai_judge": [
+        "Minta teman tidak menawarkan rokok.",
+        "Urgensi mandiri/tidak darurat berdasarkan keluhan yang disampaikan."
+      ],
+      "manusia": "tidak didukung"
+    },
+    {
+      "n": 10,
+      "record_id": "r1362",
+      "llm_judge_grounded": true,
+      "klaim_ditandai_judge": [],
+      "manusia": "didukung"
+    }
+  ],
+  "n": 10,
+  "manusia_didukung": 8,
+  "human_rate": 0.8,
+  "llm_judge_didukung": 7,
+  "judge_rate": 0.7,
+  "agreement": 0.9,
+  "kappa": 0.7368421052631581,
+  "disagreement": [
+    {
+      "n": 4,
+      "record_id": "r1582",
+      "llm_judge": false,
+      "manusia": "didukung",
+      "klaim_ditandai_judge": [
+        "Keluhan tidak menunjukkan keadaan darurat dan urgensinya tidak mendesak."
+      ]
+    }
+  ]
+}

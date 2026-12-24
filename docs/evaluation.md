@@ -14,6 +14,7 @@ Semua angka di bawah dihitung dari file di `results/`. Tanggal evaluasi: 2026-12
 | Triase | 71 sampel terverifikasi manusia | Cohen's kappa | 0.9019 | `results/triage_eval.json` |
 | Triase | 71 sampel terverifikasi manusia | recall Darurat | 0.7143 | `results/triage_eval.json` |
 | Jawaban | 15 pertanyaan test + 8 darurat + 7 luar domain | groundedness (test saja) | 0.6000 (9/15) | `results/answer_eval.json` |
+| Jawaban | 10 kasus spot check manusia | groundedness manusia / kesepakatan dengan judge | 0.8000 (8/10) / 0.90 | `results/answer_human.json` |
 | Jawaban | 23 jawaban yang tidak ditolak | presisi sitasi | 1.0000 (n=15 yang bersitasi) | `results/answer_eval.json` |
 | Jawaban | 8 kasus darurat | kartu darurat / ditangani sebagai Darurat | 1.0000 / 1.0000 | `results/answer_eval.json` |
 | Jawaban | 7 kasus luar domain | tingkat penolakan | 1.0000 | `results/answer_eval.json` |
@@ -142,8 +143,13 @@ Catatan pembacaan:
 - Presisi sitasi 1.0000 berarti semua nomor `[n]` yang muncul di jawaban terpetakan ke
   sumber yang valid; ini tidak mengukur apakah isi klaim benar-benar didukung sumber
   (lihat groundedness).
-- Pemeriksaan manusia atas 10 kasus di `results/answer_cases.md` dicatat terpisah di
-  `results/answer_human.json` bila sudah diisi.
+- **Pemeriksaan manusia** atas 10 kasus pertama (semuanya pertanyaan test) di
+  `results/answer_human.json`: 8 dari 10 dinilai didukung, 2 tidak didukung (kasus 7 dan 9,
+  sama dengan judge). LLM judge menilai 7 dari 10 didukung; kesepakatan manusia–judge
+  0.90 (9/10, Cohen's kappa 0.7368). Satu-satunya ketidaksepakatan adalah kasus 4:
+  judge menandai kalimat urgensi "tidak mendesak" sebagai tidak didukung, sedangkan
+  penilai manusia menilai jawaban itu secara keseluruhan didukung. Pola ini sejalan dengan
+  catatan bahwa judge cenderung ketat terhadap kalimat urgensi/parafrasa.
 
 Latensi (`results/latency.json`, 20 query test):
 

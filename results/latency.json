@@ -1,0 +1,109 @@
+{
+  "n": 20,
+  "median_s": 5.92,
+  "max_s": 12.54,
+  "min_s": 0.0,
+  "mean_s": 5.63,
+  "rows": [
+    {
+      "id": "r1092",
+      "seconds": 12.54,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r1542",
+      "seconds": 5.62,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r0378",
+      "seconds": 6.26,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r0633",
+      "seconds": 5.43,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r1785",
+      "seconds": 5.74,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r1912",
+      "seconds": 4.92,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r0765",
+      "seconds": 6.14,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r0597",
+      "seconds": 5.32,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r1876",
+      "seconds": 6.43,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r0643",
+      "seconds": 4.43,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r0143",
+      "seconds": 6.45,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r0362",
+      "seconds": 6.95,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r1311",
+      "seconds": 6.16,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r0478",
+      "seconds": 5.92,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r1090",
+      "seconds": 0.0,
+      "triage": "Darurat"
+    },
+    {
+      "id": "r0338",
+      "seconds": 6.78,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r2110",
+      "seconds": 0.0,
+      "triage": "Darurat"
+    },
+    {
+      "id": "r1875",
+      "seconds": 5.22,
+      "triage": "Mandiri"
+    },
+    {
+      "id": "r1704",
+      "seconds": 7.58,
+      "triage": "Perlu dokter"
+    },
+    {
+      "id": "r1503",
+      "seconds": 4.7,
+      "triage": "Mandiri"
+    }
+  ]
+}

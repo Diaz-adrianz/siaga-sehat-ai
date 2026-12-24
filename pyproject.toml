@@ -1,0 +1,18 @@
+[project]
+name = "triage-agent"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "torch",
+    "transformers",
+    "datasets",
+    "seqeval",
+    "sentence-transformers",
+    "numpy",
+    "streamlit",
+    "python-dotenv",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -86,8 +86,11 @@ for msg in history:
 
 prompt = st.chat_input("Tulis keluhan Anda di sini...")
 if prompt:
-    result = agent.reply(prompt, history)
     history.append({"role": "user", "content": prompt})
+    with st.chat_message("user"):
+        st.markdown(prompt)
+    with st.spinner("Menganalisis keluhan..."):
+        result = agent.reply(prompt, history[:-1])
     history.append(
         {
             "role": "assistant",

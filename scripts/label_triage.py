@@ -51,6 +51,11 @@ def label(n: int) -> None:
 
 
 def make_sheet() -> None:
+    if SHEET_PATH.exists():
+        with SHEET_PATH.open(encoding="utf-8", newline="") as f:
+            existing = list(csv.DictReader(f))
+        if any((r.get("kelas_manusia") or "").strip() for r in existing):
+            raise SystemExit(f"{SHEET_PATH} sudah berisi kelas_manusia; tidak ditimpa")
     records = load_records()
     test_ids = {r.id for r in split_records(records)["test"]}
     text = {r.id: r.text for r in records}
@@ -69,8 +74,16 @@ def make_sheet() -> None:
 def run_eval() -> None:
     with SHEET_PATH.open(encoding="utf-8", newline="") as f:
         verified = list(csv.DictReader(f))
-    if not any(v["kelas_manusia"].strip() for v in verified):
-        raise SystemExit("kelas_manusia masih kosong; isi dulu lalu jalankan --eval")
+    bad = [
+        v["id"]
+        for v in verified
+        if (v.get("kelas_manusia") or "").strip() not in CLASSES
+    ]
+    if bad:
+        raise SystemExit(
+            f"kelas_manusia belum valid untuk {len(bad)} baris (contoh: {', '.join(bad[:5])}); "
+            f"isi dengan salah satu dari {CLASSES} lalu jalankan --eval"
+        )
     out = evaluate_triage(verified, _read_weak())
     EVAL_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({k: out[k] for k in ("n", "kappa", "macro_f1", "accuracy", "recall")}, ensure_ascii=False, indent=2))

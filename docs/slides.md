@@ -1,4 +1,4 @@
-# Struktur Slide Presentasi
+# Struktur Slide Presentasi — Siaga Sehat
 
 UAS Pemrosesan Bahasa Alami 2026/2027 · Tema: Pengabdian Masyarakat
 Total: **12 halaman** = cover + **10 slide konten** + penutup. Batas maksimal 10 slide
@@ -40,7 +40,7 @@ Warna selalu disertai label teks/ikon; jangan mengandalkan warna saja. Kontras m
 
 **Komponen berulang**
 
-- Footer kiri: `Agen Triage Keluhan Kesehatan · UAS NLP 2026/2027`; footer kanan: nomor slide.
+- Footer kiri: `Siaga Sehat · UAS NLP 2026/2027`; footer kanan: nomor slide.
 - Badge kecil untuk status `Mandiri` (teal), `Perlu dokter` (amber), `Darurat` (merah).
 - Callout "Takeaway" satu kalimat di bawah konten pada slide evaluasi/error analysis.
 - Placeholder `[Nama]` dan `[NIM]` diisi sebelum presentasi.
@@ -71,11 +71,12 @@ Warna selalu disertai label teks/ikon; jangan mengandalkan warna saja. Kontras m
 - **Layout:** latar `#F8FAFC`, aksen garis teal kiri, judul besar, subjudul, identitas di
   bawah.
 - **Teks on-slide:**
-  - `Agen Triage Keluhan Kesehatan`
-  - `NLP end-to-end untuk literasi kesehatan masyarakat Indonesia`
+  - `Siaga Sehat`
+  - `Agen Triage Keluhan Kesehatan · NLP end-to-end untuk literasi kesehatan masyarakat Indonesia`
+  - `Cek urgensi, ambil langkah aman.`
   - `UAS Pemrosesan Bahasa Alami 2026/2027 · Tema: Pengabdian Masyarakat`
   - `[Nama] · [NIM]`
-- **Catatan visual:** tidak ada chart. Jangan tampilkan screenshot UI di cover.
+- **Catatan visual:** tidak ada chart. Logo/ikon percakapan dengan garis denyut; jangan tampilkan screenshot UI di cover.
 
 ### Slide 1 — Masalah & Tema Pengabdian Masyarakat
 
@@ -273,7 +274,7 @@ Warna selalu disertai label teks/ikon; jangan mengandalkan warna saja. Kontras m
 - **Layout:** closing card gelap `#0F172A`, teks putih, satu baris kontak.
 - **Teks on-slide:**
   - `Terima kasih`
-  - `Agen Triage Keluhan Kesehatan`
+  - `Siaga Sehat — Cek urgensi, ambil langkah aman.`
   - `[Nama] · [NIM] · [email/ repo]`
   - `Diskusi dan pertanyaan`
 - **Catatan visual:** tidak ada data baru; hentikan timer saat sesi Q&A dimulai.

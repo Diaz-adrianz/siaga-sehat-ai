@@ -1,11 +1,16 @@
-# Agen Triage Keluhan Kesehatan
+# Siaga Sehat — Agen Triage Keluhan Kesehatan
 
 **UAS Pemrosesan Bahasa Alami 2026/2027 · Tema: Pengabdian Masyarakat**
 
-Agen NLP berbahasa Indonesia yang mengubah keluhan kesehatan bebas menjadi ringkasan
-terstruktur, menentukan tingkat urgensi (**Mandiri / Perlu dokter / Darurat**), lalu
-menyusun jawaban bersitasi dari jawaban dokter di dataset. Bukan pengganti dokter: tidak
-memberi diagnosis, resep, atau dosis.
+**Siaga Sehat** · *Cek urgensi, ambil langkah aman.*
+
+**Identitas:** persona **Sari** — Sahabat Informasi Kesehatan Anda · palet teal `#0D9488`,
+navy `#0F172A`, amber `#F59E0B`, red `#DC2626`.
+
+Siaga Sehat adalah agen NLP berbahasa Indonesia yang mengubah keluhan kesehatan bebas
+menjadi ringkasan terstruktur, menentukan tingkat urgensi (**Mandiri / Perlu dokter /
+Darurat**), lalu menyusun jawaban bersitasi dari jawaban dokter di dataset. Bukan dokter:
+teman berpikir sebelum ke fasilitas kesehatan, tanpa diagnosis, resep, atau dosis.
 
 > **Ringkasan untuk penilai:** pipeline end-to-end (NER IndoBERT fine-tune + triage LLM +
 > retrieval embedding + answer generation + guardrail), 35 tes lulus, semua metrik dan

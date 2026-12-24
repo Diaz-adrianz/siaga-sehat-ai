@@ -1,4 +1,4 @@
-# Naskah dan Aksi Presentasi (10 menit)
+# Naskah dan Aksi Presentasi — Siaga Sehat (10 menit)
 
 Panduan berbicara dan bertindak per slide. Struktur visual, style guide, dan data chart
 ada di `docs/slides.md`. Seluruh waktu dihitung termasuk cover dan penutup.
@@ -35,9 +35,9 @@ ada di `docs/slides.md`. Seluruh waktu dihitung termasuk cover dan penutup.
 **Aksi:** tampilkan slide Cover; berdiri di sisi kiri layar, jangan menunjuk layar dulu.
 
 **Ucapan:**
-> "Selamat pagi/siang. Saya [Nama], NIM [NIM]. Proyek saya berjudul Agen Triage Keluhan
-> Kesehatan: agen NLP berbahasa Indonesia untuk membantu masyarakat menilai urgensi keluhan
-> dan memahami informasi kesehatan awal. Ini bukan pengganti dokter."
+> "Selamat pagi/siang. Saya [Nama], NIM [NIM]. Proyek saya **Siaga Sehat**—agen triage
+> keluhan kesehatan berbahasa Indonesia. Tagline-nya: cek urgensi, ambil langkah aman.
+> Ini bukan pengganti dokter, tetapi teman berpikir sebelum ke fasilitas kesehatan."
 
 ## Slide 1 — Masalah & Tema Pengabdian Masyarakat (0:20–1:05)
 
@@ -178,9 +178,9 @@ medis".
 > intake. Fase dua: latih classifier triase ringan, tambah sumber seperti Kemenkes, dan
 > perbaiki retrieval untuk topik langka serta kalimat pembuka generik. Fase tiga: uji pilot
 > di Posyandu atau Puskesmas dengan umpan balik kader dan tenaga medis, lalu pertimbangkan
-> model lokal untuk mode luring. Intinya: agen ini menunjukkan pipeline NLP end-to-end yang
-> terukur, aman dipakai sebagai literasi awal, dan punya peta perbaikan yang jelas. Terima
-> kasih."
+> model lokal untuk mode luring. Intinya: **Siaga Sehat** menunjukkan pipeline NLP
+> end-to-end yang terukur, aman dipakai sebagai literasi awal, dan punya peta perbaikan
+> yang jelas. Terima kasih."
 
 ## End — 9:25–10:00
 

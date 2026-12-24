@@ -12,7 +12,8 @@ from src.retrieval import Index
 from src.triage import select_fewshot
 
 DISCLAIMER = (
-    "Bukan pengganti dokter. Tidak memberi diagnosis, resep, atau dosis. "
+    "Bukan dokter. Teman berpikir sebelum ke fasilitas kesehatan. "
+    "Tidak memberi diagnosis, resep, atau dosis. "
     "Jawaban bersumber dari konten edukasi Alodokter yang dikutip dengan tautan."
 )
 
@@ -43,10 +44,13 @@ def load_agent() -> Agent:
     )
 
 
-st.set_page_config(page_title="Asisten Triage Keluhan Kesehatan")
-st.title("Asisten Triage Keluhan Kesehatan")
+st.set_page_config(page_title="Siaga Sehat — Agen Triage Keluhan Kesehatan")
+st.title("Siaga Sehat")
+st.caption("Agen Triage Keluhan Kesehatan · Cek urgensi, ambil langkah aman.")
 
 with st.sidebar:
+    st.markdown("### Siaga Sehat")
+    st.caption("Sari — Sahabat Informasi Kesehatan Anda")
     st.warning(DISCLAIMER)
     st.markdown("**Tingkat urgensi**")
     st.markdown("- **Mandiri**: perawatan di rumah, pantau")
